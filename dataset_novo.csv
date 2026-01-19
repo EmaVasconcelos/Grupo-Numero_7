@@ -1,0 +1,761 @@
+Student ID,Age,Gender,Academic Performance (GPA),Study Hours Per Week,Social Media Usage (Hours per day),Sleep Duration (Hours per night),Physical Exercise (Hours per week),Family Support,Financial Stress,Peer Pressure,Relationship Stress,Mental Stress Level,Counseling Attendance,Diet Quality,Stress Coping Mechanisms,Cognitive Distortions,Family Mental Health History,Medical Condition,Substance Use
+802-17-3671,22,Female,2,9,2,12,2,Very low,Very low,Moderate,Very high,9,No,Very low quality,Walking or Nature Walks,High,No,Yes,Very low
+871-12-8572,25,Female,0,28,0,6,0,Very low,Very low,Very low,Low,9,Yes,Moderate quality,Meditation,Low,Yes,No,Very low
+495-13-2672,24,Female,0,45,3,12,10,Moderate,Moderate,Very low,High,9,Yes,Very high,Reading,Very low,Yes,Yes,Moderate
+365-77-2496,20,Male,2,8,7,7,4,Very low,Moderate,Low,Very high,1,No,Very low quality,Social Media Engagement,Low,Yes,No,High
+664-76-5622,28,Male,0,14,6,8,1,Low,High,High,Low,7,Yes,Very low quality,Exercise,Very low,Yes,No,Moderate
+386-91-7629,24,Female,2,27,7,4,3,Low,Very low,Very low,Very high,2,No,High quality,Talking to Friends,Moderate,Yes,No,Very low
+740-27-0902,23,Female,1,30,5,9,3,Very high,High,Moderate,Very high,10,No,Very high,Yoga,Very low,Yes,No,Very low
+193-03-0467,25,Male,3,12,0,4,5,Very high,Very high,Very low,Moderate,4,No,Very low quality,Meditation,Very high,No,Yes,Moderate
+195-29-3231,19,Female,3,19,1,6,10,Very high,Very high,Moderate,Moderate,8,No,Moderate quality,Talking to Friends,High,No,No,Moderate
+504-53-5581,21,Male,3,4,1,4,8,Low,High,Very low,Very high,1,Yes,High quality,Talking to Friends,Very high,Yes,Yes,Moderate
+282-69-0356,24,Male,3,38,6,11,4,Low,Very high,High,Very high,10,Yes,Very low quality,Exercise,Very high,No,Yes,Very high
+803-83-7625,25,Male,2,2,8,12,3,Moderate,High,Very high,Low,3,Yes,Very low quality,Reading,High,Yes,Yes,High
+249-06-6401,25,Female,0,30,3,10,3,Low,Moderate,Very high,Very high,9,No,Very low quality,Reading,Low,Yes,No,High
+713-55-3396,21,Female,0,39,2,4,0,Very low,Very high,Very high,Very high,4,Yes,Very high,Exercise,High,No,No,Very low
+879-05-6220,22,Male,0,44,5,10,2,High,Moderate,Very low,Low,10,Yes,Moderate quality,Reading,High,Yes,No,Low
+355-95-4355,24,Female,2,49,3,4,4,High,Moderate,High,Very low,3,No,High quality,Social Media Engagement,High,Yes,No,Very high
+658-67-3956,23,Female,0,19,4,5,10,Low,Very high,Moderate,High,1,No,Very low quality,Watching Sports,Very high,No,Yes,Very low
+161-68-2043,18,Female,0,26,5,8,3,Moderate,Low,Very low,Very low,9,No,Low quality,Exercise,Moderate,No,No,Very high
+438-56-6737,27,Male,3,54,6,5,8,Moderate,Low,Low,Very high,4,No,Low quality,Yoga,Very high,No,No,Very low
+489-39-4380,24,Female,0,35,4,12,0,Very high,Low,Low,Moderate,3,Yes,Moderate quality,Spending Time Alone,Very low,Yes,No,Moderate
+375-79-2097,18,Female,2,49,5,7,2,Very low,Moderate,Very low,Very low,1,No,Very low quality,Spending Time Alone,Very high,Yes,No,Low
+861-60-5151,30,Other,0,37,4,12,10,High,Moderate,Very high,High,4,No,Low quality,Watching Sports,Very high,Yes,No,Very low
+629-99-0767,24,Male,1,8,1,6,7,High,Low,High,High,1,Yes,Very low quality,Social Media Engagement,High,No,Yes,Moderate
+115-75-7195,28,Other,4,21,8,12,8,High,Low,Moderate,Very high,1,Yes,Very low quality,Travelling,Moderate,Yes,Yes,High
+589-36-1147,28,Male,4,58,8,11,4,Moderate,Very high,Moderate,Very low,3,Yes,Very high,Walking or Nature Walks,Very low,Yes,Yes,High
+517-61-7254,23,Female,2,32,1,7,8,Very high,High,Very high,Very low,6,Yes,Moderate quality,Talking to Friends,Very low,No,Yes,Very high
+373-92-3214,29,Female,3,13,8,7,7,Low,Low,Low,High,8,Yes,High quality,Spending Time Alone,Moderate,No,No,Very high
+148-22-9008,25,Female,4,46,2,12,2,Very high,High,Very low,Very low,7,Yes,Moderate quality,Talking to Friends,Moderate,Yes,No,Moderate
+270-48-3167,28,Male,3,19,3,11,4,High,High,Moderate,Very high,10,No,High quality,Talking to Friends,Very low,No,Yes,Low
+594-28-4204,26,Other,3,46,6,5,8,High,Very high,Very high,Low,8,No,Low quality,Watching Sports,High,Yes,No,Low
+631-14-1769,28,Male,1,43,1,10,0,Moderate,Low,Low,High,1,Yes,Low quality,Exercise,Moderate,Yes,Yes,Very low
+832-04-3592,18,Male,3,7,4,4,2,Very low,Moderate,Very low,Very high,10,No,High quality,Watching Sports,Low,No,No,Very low
+810-52-2018,20,Female,2,11,3,6,7,Low,Very low,High,Low,1,Yes,Very high,Travelling,Low,Yes,No,Low
+230-07-5794,26,Female,2,34,3,10,2,Very low,Very high,Very low,Moderate,9,No,Low quality,Exercise,Moderate,Yes,Yes,Low
+777-52-9937,18,Female,0,36,7,5,2,Very low,Very low,Very low,High,4,Yes,Moderate quality,Meditation,Low,Yes,Yes,Very low
+505-69-0221,22,Female,1,49,2,9,1,Very high,Low,Low,Low,2,No,Low quality,Travelling,Very high,Yes,No,Low
+204-29-1694,21,Male,3,40,3,10,5,Low,Very low,Low,Very high,4,No,Low quality,Social Media Engagement,High,Yes,Yes,Moderate
+535-17-9130,27,Male,0,15,7,4,1,Very low,High,Very low,Very low,1,No,Very high,Reading,Moderate,No,Yes,High
+403-92-9632,25,Male,0,6,8,9,3,High,Very high,Low,Very low,8,No,High quality,Meditation,Very high,Yes,No,High
+295-62-4300,23,Male,4,25,5,8,6,Low,Very low,High,High,8,No,Very high,Social Media Engagement,High,Yes,No,Low
+408-46-2153,24,Male,4,59,0,11,6,Very low,Moderate,Low,High,6,Yes,Very high,Meditation,Low,No,No,Moderate
+292-85-0963,21,Male,1,17,2,8,8,Moderate,Low,Very high,High,5,No,Low quality,Talking to Friends,Moderate,Yes,Yes,Very high
+831-71-1472,21,Male,1,21,8,6,9,Moderate,Very high,Moderate,Moderate,8,Yes,Moderate quality,Reading,Very low,Yes,No,Low
+742-17-8756,29,Male,3,4,1,10,7,Low,Very low,Moderate,Moderate,9,No,Very low quality,Exercise,Very high,No,No,Moderate
+209-21-5372,24,Male,1,10,3,8,1,Very high,Low,Moderate,Moderate,2,Yes,Moderate quality,Exercise,Low,No,Yes,Very low
+288-28-5340,28,Male,3,5,7,7,10,High,Very high,High,High,6,Yes,Moderate quality,Watching Sports,Very high,No,No,Very low
+532-53-7106,30,Male,4,28,7,11,6,Low,Moderate,Moderate,Moderate,1,Yes,Low quality,Watching Sports,Very high,Yes,No,Moderate
+407-39-5818,24,Other,4,48,7,11,1,Moderate,Low,Moderate,Very high,4,Yes,Low quality,Meditation,Very low,No,Yes,Moderate
+740-68-1900,19,Female,0,60,8,5,8,Low,Very low,Moderate,Very high,10,No,Very high,Social Media Engagement,Moderate,No,No,Low
+100-42-4509,28,Male,2,20,7,10,2,Moderate,Very high,Moderate,Moderate,1,Yes,Low quality,Talking to Friends,Very low,Yes,No,Moderate
+777-29-7370,21,Female,3,0,4,12,10,Low,Low,Moderate,Low,5,No,Moderate quality,Reading,Very low,Yes,No,Moderate
+117-12-6960,18,Other,1,21,2,11,7,Very high,Very low,Low,Moderate,8,Yes,High quality,Yoga,High,Yes,Yes,Very low
+866-68-4346,27,Female,4,44,6,10,2,High,Very low,Very high,Very high,2,No,Moderate quality,Exercise,Very high,Yes,No,High
+687-83-4719,24,Male,3,24,2,6,7,Very low,Moderate,Moderate,Very low,2,Yes,Very low quality,Spending Time Alone,Moderate,Yes,No,High
+736-72-0270,18,Female,3,2,4,11,1,Very low,Very low,Low,Moderate,4,Yes,Very high,Walking or Nature Walks,Very low,No,No,Very low
+185-53-6544,18,Male,2,19,8,5,10,Low,High,Very low,High,9,No,Very high,Walking or Nature Walks,Low,Yes,Yes,Very high
+483-60-4480,27,Female,3,17,2,7,1,Low,Low,Very high,Very low,5,Yes,Very high,Exercise,Very high,No,No,Very low
+292-04-4209,18,Female,2,18,3,11,7,High,High,Very low,High,1,No,Very high,Reading,High,No,Yes,Moderate
+383-42-5117,29,Male,1,9,6,6,7,Moderate,Very high,Moderate,Moderate,1,No,High quality,Talking to Friends,Moderate,No,Yes,High
+588-56-7179,25,Female,2,28,8,9,6,Very low,Moderate,Very high,Low,9,Yes,Very high,Reading,Low,Yes,Yes,Very high
+339-20-6030,26,Female,2,12,2,4,2,Moderate,High,Low,Low,1,No,Very high,Meditation,High,No,No,Low
+691-94-2434,25,Male,3,1,5,11,1,Low,Low,Very high,Moderate,8,Yes,Very low quality,Exercise,Very high,No,No,Low
+683-65-1968,30,Male,3,0,1,6,9,Very high,Moderate,High,Very low,9,No,Very high,Meditation,Moderate,No,Yes,High
+387-67-7202,28,Female,4,59,8,10,9,Low,Very high,High,Low,9,Yes,Very low quality,Exercise,Low,No,Yes,High
+209-32-8628,30,Male,0,31,2,11,0,High,High,Very high,Low,8,No,Moderate quality,Spending Time Alone,Moderate,No,Yes,Very low
+850-13-5324,22,Male,1,13,5,11,8,Low,Very high,Moderate,Very low,3,No,Very low quality,Exercise,Very low,No,Yes,Low
+178-03-0028,24,Female,4,54,7,12,4,Low,Very low,Very high,Very low,4,No,Moderate quality,Social Media Engagement,Very high,Yes,No,Very low
+800-36-7705,30,Female,0,14,3,10,3,Very low,High,Very high,Very low,5,No,Moderate quality,Exercise,High,Yes,No,Low
+367-56-4708,18,Female,0,57,2,5,1,Moderate,Very low,Very high,Very high,3,No,Low quality,Travelling,High,No,No,High
+297-69-4479,24,Male,3,53,4,4,10,High,Moderate,Moderate,Low,4,Yes,Very high,Social Media Engagement,High,No,Yes,Moderate
+592-23-4557,20,Other,2,14,8,8,6,Low,Very low,Moderate,Low,8,No,Very high,Watching Sports,Low,Yes,Yes,Moderate
+252-89-3971,18,Male,1,41,2,4,8,High,Very high,Moderate,Low,4,No,Very high,Yoga,Moderate,Yes,Yes,Very low
+811-27-2129,24,Male,0,53,5,6,10,Moderate,Very low,High,Low,2,Yes,Moderate quality,Watching Sports,Very high,Yes,No,Very high
+747-47-2831,19,Other,0,50,6,5,4,Low,High,High,Low,5,No,Low quality,Meditation,Low,Yes,Yes,Very low
+526-78-3751,18,Male,3,37,1,7,5,Moderate,Very high,High,Moderate,5,Yes,Very high,Talking to Friends,Very low,No,No,High
+481-45-3887,23,Female,3,36,2,6,9,Moderate,Very high,High,Low,6,No,Low quality,Exercise,High,No,No,Very low
+751-18-9499,30,Female,0,36,2,12,9,High,High,Low,Moderate,3,Yes,Moderate quality,Social Media Engagement,High,No,Yes,Low
+124-71-1553,25,Male,1,16,4,5,6,Moderate,Very low,High,Very low,7,Yes,Low quality,Social Media Engagement,Very low,No,No,Low
+214-58-4982,18,Other,0,42,5,11,0,Low,Very high,Moderate,Low,8,Yes,Very high,Exercise,Low,No,No,Moderate
+474-66-6263,28,Male,2,15,4,6,4,Moderate,Very high,Very high,High,5,Yes,Low quality,Talking to Friends,Very high,Yes,Yes,Very high
+204-16-7799,26,Female,1,36,1,7,0,High,Moderate,Low,High,7,Yes,Low quality,Exercise,Very low,No,Yes,Very high
+366-05-7001,21,Female,0,38,1,9,7,Very low,High,Moderate,Very high,8,Yes,Low quality,Exercise,Very high,No,No,Very high
+293-94-5530,21,Other,3,53,3,10,5,Very low,Very low,Very high,Moderate,10,Yes,Moderate quality,Travelling,Moderate,No,Yes,High
+667-21-2334,21,Female,0,59,7,7,10,Low,High,Low,Low,2,No,Very low quality,Reading,Very low,Yes,Yes,Low
+652-50-6948,26,Male,3,51,0,4,1,Moderate,Moderate,Very high,Low,9,Yes,Moderate quality,Social Media Engagement,Very high,Yes,No,Very low
+429-54-5963,20,Other,2,53,2,5,9,Low,Low,Very high,High,7,No,High quality,Exercise,Moderate,Yes,No,Very low
+821-85-3152,18,Male,4,33,0,12,2,Very low,Very high,High,Moderate,7,Yes,High quality,Yoga,Very high,No,No,Very high
+767-02-0514,30,Female,4,60,2,4,1,High,Moderate,High,High,3,No,Very high,Social Media Engagement,Very high,Yes,Yes,High
+135-19-3886,27,Female,3,38,7,7,2,High,Very high,High,Very high,5,Yes,Low quality,Travelling,Low,No,Yes,High
+124-45-0187,27,Female,2,21,0,7,8,Low,High,Low,Very low,3,No,High quality,Meditation,High,Yes,No,High
+508-77-1604,25,Female,3,30,5,10,6,High,Very high,Low,Very low,7,Yes,Low quality,Social Media Engagement,Moderate,No,No,Moderate
+631-57-6187,30,Male,4,42,2,7,5,Moderate,Moderate,High,High,8,Yes,Very high,Meditation,Low,Yes,Yes,Moderate
+729-12-6141,27,Male,1,54,6,6,10,Very low,Very high,High,Low,1,Yes,Very low quality,Travelling,Very low,No,No,Very high
+609-64-7643,26,Female,0,47,2,11,0,High,Very low,High,Very low,2,Yes,Moderate quality,Exercise,Very low,No,No,Low
+730-87-4838,20,Male,4,38,3,8,9,High,Very high,High,Moderate,2,No,Low quality,Spending Time Alone,Moderate,Yes,No,Very low
+838-92-9671,23,Female,3,54,4,4,10,Low,Very low,Very low,Very low,6,Yes,Low quality,Meditation,Very low,Yes,Yes,Moderate
+250-73-3043,29,Male,1,51,0,11,10,Low,High,Low,Moderate,10,No,Moderate quality,Spending Time Alone,Very low,No,No,Very low
+755-25-6365,25,Female,2,2,1,8,1,Very low,Very low,Moderate,Very high,6,No,High quality,Travelling,High,Yes,No,High
+392-82-0634,30,Female,0,24,1,7,7,Low,Very low,Low,Very high,10,No,Very high,Meditation,Moderate,No,No,Very low
+553-73-9451,25,Female,1,13,1,10,5,Low,Very high,Moderate,Low,7,No,Very high,Social Media Engagement,High,No,No,Very high
+213-22-7971,26,Male,3,8,4,9,8,Very low,Very high,Very high,Low,5,No,Very high,Yoga,High,No,No,Moderate
+620-60-6101,23,Female,1,59,1,7,2,Very low,High,High,Low,6,No,Very low quality,Talking to Friends,Very low,No,Yes,Moderate
+219-05-2185,19,Male,2,54,4,10,7,High,Low,Very low,High,1,Yes,Very high,Reading,Very high,No,Yes,Moderate
+332-05-7324,19,Male,3,7,7,8,9,High,Very low,Very low,Low,5,No,Very low quality,Talking to Friends,Very low,No,Yes,High
+138-22-1341,23,Female,4,57,8,5,3,Moderate,High,Very high,Low,5,Yes,Moderate quality,Exercise,Moderate,No,Yes,Low
+347-81-9759,26,Other,4,29,3,12,5,Moderate,Low,Moderate,Very low,8,Yes,Very high,Reading,Moderate,Yes,Yes,Moderate
+500-75-5507,27,Female,2,3,7,9,6,Very high,High,Moderate,High,8,No,Low quality,Yoga,Moderate,Yes,No,Very low
+735-88-4515,21,Male,4,3,6,10,9,Moderate,High,High,High,2,No,Low quality,Meditation,Low,No,No,Low
+830-93-7957,29,Female,2,36,4,11,0,Moderate,Moderate,Very low,Very low,1,No,Very high,Social Media Engagement,Very high,No,Yes,Low
+629-52-7023,29,Male,1,53,7,9,1,High,Very high,Moderate,Moderate,7,No,High quality,Walking or Nature Walks,High,Yes,Yes,Low
+400-21-6724,23,Male,4,0,3,9,5,Low,High,High,Low,10,No,Very low quality,Meditation,High,Yes,No,Moderate
+479-91-6861,18,Male,3,45,3,7,5,Very high,Low,Very low,Moderate,2,No,Low quality,Yoga,Very high,Yes,No,Very high
+512-53-1330,20,Female,3,8,3,10,2,Moderate,Moderate,Very high,Moderate,9,No,Moderate quality,Walking or Nature Walks,Very low,No,Yes,High
+211-15-8624,23,Female,4,19,6,11,5,High,High,Moderate,High,3,Yes,Very high,Reading,Low,Yes,No,Very low
+586-54-6715,27,Female,0,23,8,11,4,High,Moderate,High,Low,1,Yes,Very low quality,Travelling,Very low,No,No,High
+163-09-3422,25,Male,0,55,8,11,9,High,Very high,High,Very high,1,No,Very high,Reading,Very low,No,No,Very high
+596-04-1416,21,Male,4,17,7,6,7,Moderate,High,Low,High,5,No,High quality,Talking to Friends,Low,Yes,Yes,Very high
+638-52-2815,24,Female,1,0,4,10,0,High,Very high,Very high,Very low,2,Yes,Very high,Yoga,Moderate,Yes,No,High
+217-66-0052,24,Female,2,56,2,4,9,Very high,Low,High,Very low,2,Yes,Moderate quality,Travelling,Moderate,No,Yes,Low
+276-11-5486,30,Female,3,26,0,7,4,High,Moderate,Low,Low,2,Yes,Very low quality,Reading,Very low,No,No,High
+786-72-6825,21,Female,3,11,8,11,4,High,Very high,High,Low,10,Yes,Moderate quality,Meditation,Very high,No,Yes,Very low
+618-46-7437,25,Male,3,43,8,12,6,High,Very low,Low,Moderate,6,Yes,Very high,Watching Sports,Moderate,No,No,Moderate
+447-34-8357,21,Female,2,44,5,12,10,Moderate,Low,Low,Moderate,3,Yes,High quality,Yoga,High,No,No,High
+581-07-0225,25,Female,1,20,5,7,1,High,Moderate,High,Moderate,7,No,High quality,Watching Sports,Very high,Yes,Yes,Low
+470-08-9695,28,Other,4,8,2,4,5,Low,Very high,Very high,Low,1,No,High quality,Spending Time Alone,Very low,No,Yes,High
+432-35-6566,20,Male,4,27,7,9,7,Moderate,High,Low,Low,6,Yes,Low quality,Travelling,High,Yes,No,Low
+840-63-7764,24,Non-binary,4,24,3,7,9,Very high,Moderate,Very high,Very high,7,No,Moderate quality,Watching Sports,Low,No,No,Low
+768-78-3237,21,Non-binary,2,12,0,12,0,Low,Very high,High,Low,10,No,Low quality,Yoga,Moderate,No,Yes,Low
+102-51-9968,18,Female,1,39,6,7,7,Very low,Very high,High,Very low,6,No,Moderate quality,Spending Time Alone,Very low,Yes,No,High
+501-67-5697,23,Female,3,12,4,10,7,Low,Very low,High,Very high,5,Yes,Moderate quality,Exercise,Low,Yes,No,Moderate
+819-14-2694,29,Female,1,24,5,8,9,Very low,High,High,Very high,1,No,Very low quality,Meditation,Very high,Yes,No,Very high
+380-99-9542,24,Other,3,58,3,12,7,Low,Low,Moderate,Very low,9,Yes,Low quality,Yoga,Low,Yes,Yes,Very high
+429-63-3333,25,Male,4,41,8,6,6,Very low,Moderate,Very high,Moderate,8,Yes,Very high,Talking to Friends,Very high,No,No,Very low
+605-97-7460,28,Female,2,51,4,11,6,Very high,Moderate,Very low,Low,7,No,Very low quality,Social Media Engagement,High,Yes,Yes,Moderate
+156-59-9054,18,Male,4,27,8,6,5,Very high,Low,Very high,Moderate,8,Yes,Very low quality,Exercise,Low,No,No,Moderate
+567-20-0671,20,Female,2,34,2,9,1,High,High,Moderate,High,2,No,Very low quality,Social Media Engagement,High,Yes,No,Very high
+115-05-2082,24,Male,1,22,2,12,0,Moderate,Very high,Low,Very high,6,No,Low quality,Reading,Very high,Yes,No,Very high
+648-32-3365,28,Female,0,24,7,10,3,Very high,Moderate,Very low,Low,5,Yes,Very high,Spending Time Alone,Very high,Yes,Yes,Very high
+747-92-3547,29,Male,3,45,6,8,6,Very low,Low,High,Low,3,No,Very low quality,Reading,Very high,Yes,No,Very low
+430-08-1444,19,Female,0,42,3,11,1,Low,Very high,Very low,Very high,7,Yes,Very low quality,Spending Time Alone,Low,Yes,Yes,Very low
+311-25-5374,30,Male,0,49,7,11,1,Very low,Low,Very low,Moderate,10,No,Moderate quality,Watching Sports,Very high,Yes,No,Moderate
+508-61-1958,25,Female,2,58,5,11,5,High,Moderate,Very high,Very high,10,Yes,High quality,Social Media Engagement,Low,No,Yes,Moderate
+311-01-4979,21,Male,0,0,7,6,4,High,Very high,Very low,Low,9,No,Moderate quality,Reading,Very low,No,Yes,Very low
+357-60-6383,18,Male,2,26,3,5,10,Very high,Moderate,Low,High,8,No,Low quality,Reading,Moderate,No,Yes,Very high
+582-66-4545,25,Male,1,12,1,8,0,Very low,Low,Very low,Moderate,4,Yes,Low quality,Social Media Engagement,High,No,Yes,High
+857-78-9982,29,Female,3,24,6,7,3,Moderate,Moderate,Low,Very high,4,No,Low quality,Social Media Engagement,Low,Yes,No,Moderate
+361-01-5382,23,Female,0,1,3,7,3,Moderate,Very high,Very low,High,8,No,Low quality,Meditation,Low,Yes,No,Moderate
+655-35-0977,22,Male,3,21,1,8,10,Very low,Low,Moderate,Very low,8,Yes,Low quality,Exercise,Very low,No,No,Low
+704-27-3229,23,Female,1,29,8,4,9,Moderate,Low,High,Low,1,Yes,Very low quality,Walking or Nature Walks,Moderate,No,No,Very high
+630-45-3543,19,Male,1,55,6,10,5,Moderate,Very high,Low,Very high,5,Yes,High quality,Talking to Friends,Low,Yes,No,High
+143-64-7699,22,Female,4,31,5,8,4,Moderate,Very high,High,Very low,8,No,Moderate quality,Walking or Nature Walks,High,No,No,High
+380-01-5180,26,Female,2,44,7,10,9,Very low,Moderate,Moderate,High,5,No,Very low quality,Reading,Very high,No,Yes,High
+358-27-6734,22,Male,0,18,6,4,4,Very low,Very high,Very low,Very high,8,No,Very high,Watching Sports,Very low,No,Yes,Low
+763-50-9563,27,Male,0,20,1,4,3,Moderate,High,Moderate,Low,5,Yes,Very low quality,Exercise,Very low,Yes,No,Moderate
+679-91-0440,19,Male,0,38,5,12,1,Low,Moderate,High,Very low,1,Yes,Very high,Reading,Low,Yes,Yes,Very low
+686-76-8831,23,Female,1,18,8,6,1,Very high,Moderate,High,Moderate,9,No,Moderate quality,Walking or Nature Walks,Very low,No,Yes,Very high
+327-52-9753,20,Female,2,22,0,12,0,Very high,Low,Low,High,7,Yes,Very low quality,Yoga,Low,No,No,High
+469-83-1014,28,Male,3,6,8,7,4,Moderate,Very high,High,High,9,No,High quality,Walking or Nature Walks,Very high,No,Yes,Low
+730-70-1674,26,Male,2,5,0,5,2,Very high,Very high,Very low,Low,4,Yes,Very low quality,Walking or Nature Walks,Very low,Yes,No,Very low
+779-26-7175,25,Female,4,15,5,9,0,Very high,High,Very low,Very high,7,No,High quality,Watching Sports,High,No,Yes,Moderate
+817-11-4511,28,Female,2,5,7,11,6,Very high,High,High,Very low,9,No,Very high,Walking or Nature Walks,Moderate,No,Yes,Moderate
+761-08-6341,21,Male,2,60,6,4,3,Very high,Very low,Moderate,High,4,Yes,Very high,Yoga,Moderate,No,Yes,Very low
+169-56-0960,19,Male,1,0,5,11,8,Very high,Low,Very low,Low,5,No,High quality,Meditation,Moderate,No,No,Low
+616-12-8556,27,Male,3,47,8,10,0,Low,High,Very high,Very low,5,Yes,Very low quality,Talking to Friends,Very low,No,No,Very high
+858-37-7984,22,Other,2,34,8,8,8,Very low,Moderate,Very low,Very low,8,Yes,Low quality,Travelling,Very low,No,Yes,Low
+235-80-3727,21,Female,2,11,6,12,1,Very high,Low,Moderate,Moderate,10,No,Very low quality,Social Media Engagement,Low,Yes,Yes,High
+217-43-4810,21,Female,3,36,6,11,3,Moderate,Very low,Very low,Very high,3,Yes,Moderate quality,Watching Sports,High,No,No,High
+588-69-4170,24,Female,3,7,2,10,1,Very low,Very low,Very high,Moderate,1,Yes,Very low quality,Talking to Friends,Very low,Yes,Yes,Very low
+224-13-7621,27,Female,2,27,5,10,5,Low,Moderate,Moderate,Very low,4,No,Very high,Yoga,Very low,Yes,No,High
+754-33-1593,28,Other,1,11,7,12,5,High,Low,Low,Very low,9,Yes,Very high,Social Media Engagement,Low,No,No,High
+202-42-0001,26,Female,0,51,4,12,4,Low,High,Low,Very low,7,Yes,High quality,Watching Sports,Low,No,No,Very low
+891-44-0532,24,Female,1,50,2,12,7,Very high,Very low,Very high,Moderate,4,No,Low quality,Yoga,Very high,No,Yes,Moderate
+489-83-9210,19,Male,2,25,5,6,6,Moderate,Very low,Low,Very high,2,No,Low quality,Watching Sports,Moderate,Yes,Yes,Very low
+505-67-4877,20,Female,2,18,0,7,1,High,Very low,High,Low,10,No,Very high,Social Media Engagement,High,Yes,Yes,Low
+490-85-9933,21,Male,3,17,0,11,10,Very high,Moderate,Moderate,Very low,3,Yes,Low quality,Meditation,Low,No,No,Moderate
+149-82-1193,22,Other,2,44,5,11,3,Low,Low,Moderate,Very high,2,Yes,Low quality,Travelling,Very high,No,Yes,High
+449-71-1303,27,Female,3,45,2,7,4,High,Low,Low,Moderate,3,No,Low quality,Watching Sports,Low,Yes,Yes,Very low
+855-81-6070,27,Male,3,39,3,4,6,Very low,Moderate,Very low,Very high,3,Yes,High quality,Watching Sports,Low,Yes,No,Very high
+538-54-0209,26,Female,3,38,2,9,4,Moderate,Low,High,Moderate,9,No,Low quality,Yoga,Low,No,No,Very high
+785-18-1267,18,Female,4,50,0,8,3,Moderate,Very high,Low,Moderate,3,No,Very high,Spending Time Alone,Very low,Yes,No,High
+315-14-3308,21,Female,1,32,8,8,0,High,Very high,Very high,Low,8,Yes,High quality,Talking to Friends,Moderate,Yes,No,Low
+572-36-3852,26,Male,0,0,2,7,5,Low,Low,High,Very low,3,Yes,Very high,Social Media Engagement,Moderate,Yes,No,Very high
+192-13-3343,30,Male,0,33,1,11,5,High,Low,Moderate,Low,9,No,Low quality,Reading,High,No,No,Very high
+247-09-1709,22,Female,4,57,4,7,2,Very high,Moderate,Very high,Low,3,Yes,Very low quality,Yoga,Low,No,Yes,High
+638-37-6479,28,Male,1,7,2,5,6,Moderate,Low,Very high,Very high,1,Yes,Very low quality,Exercise,Very high,No,Yes,High
+585-40-0453,25,Female,2,8,6,4,5,Very low,Low,Moderate,Low,9,Yes,Very high,Spending Time Alone,Very high,Yes,No,High
+834-48-2185,23,Female,3,12,8,8,9,Moderate,Low,Moderate,High,10,Yes,Very high,Social Media Engagement,Very low,Yes,No,Very low
+430-98-7843,26,Female,4,2,4,10,1,High,Very high,Very high,Very high,6,Yes,Moderate quality,Travelling,Very high,Yes,No,High
+891-94-6731,25,Female,1,25,6,8,0,Very low,Moderate,Very low,Moderate,8,No,Moderate quality,Talking to Friends,Low,No,Yes,Very low
+792-17-2824,23,Male,4,21,7,12,4,Very high,High,Low,Moderate,10,Yes,Moderate quality,Exercise,High,Yes,No,Very high
+174-38-8655,20,Female,4,46,1,7,2,Very low,Very high,Very high,High,6,No,High quality,Travelling,Low,No,Yes,Very low
+307-28-5129,24,Female,0,31,4,9,4,High,Moderate,Very high,Low,10,No,Very low quality,Yoga,High,Yes,No,Very low
+781-32-3795,22,Female,2,57,6,7,9,Very high,Very high,Moderate,Very low,6,Yes,Very low quality,Spending Time Alone,Very low,Yes,Yes,Very low
+628-54-3016,30,Male,3,9,1,11,8,Moderate,Low,Very high,Very high,6,Yes,Moderate quality,Travelling,Very low,Yes,Yes,Very high
+751-44-1313,22,Female,0,3,0,7,3,High,Moderate,High,Very low,2,No,High quality,Watching Sports,Low,No,No,Very high
+663-29-0123,19,Male,1,5,5,12,5,Moderate,High,Very high,Very low,9,No,High quality,Exercise,Low,No,No,High
+667-64-2830,27,Male,2,46,0,6,2,High,Very low,Very high,High,3,Yes,Very high,Reading,High,Yes,No,Moderate
+482-19-3391,30,Male,2,14,2,12,4,Low,Moderate,Moderate,Very low,8,Yes,Low quality,Walking or Nature Walks,Low,Yes,No,Very high
+725-20-8354,30,Female,1,10,7,8,4,Very high,Low,Very high,Very high,7,Yes,Moderate quality,Travelling,High,No,No,Low
+381-57-2885,20,Other,3,33,0,6,4,High,Low,Moderate,Very high,1,No,Very high,Spending Time Alone,High,Yes,No,Very high
+415-38-9662,21,Female,4,54,8,6,7,High,Very high,Moderate,Moderate,5,Yes,Moderate quality,Reading,Moderate,Yes,Yes,Low
+513-29-6152,18,Male,2,37,6,6,7,Very low,Moderate,Very low,Very low,5,No,Low quality,Travelling,Very low,Yes,Yes,Moderate
+788-65-2738,29,Male,0,60,0,11,0,Low,Very low,Very low,Very low,8,Yes,Very high,Reading,Moderate,No,Yes,High
+565-85-9492,21,Male,0,24,3,11,1,Very low,Very high,Very high,Low,1,Yes,High quality,Reading,Very high,No,No,Moderate
+543-17-1815,18,Other,1,51,8,11,7,Low,Moderate,Low,Moderate,2,No,High quality,Meditation,Very low,Yes,Yes,Low
+463-90-8517,23,Male,2,16,3,8,10,Very low,Low,Very low,High,4,Yes,Very low quality,Meditation,High,No,No,High
+764-31-6447,22,Female,2,44,6,12,5,Moderate,Very high,Moderate,Very low,9,No,Very high,Reading,Moderate,Yes,No,Moderate
+462-74-2046,18,Male,3,47,7,6,1,Low,Moderate,Very low,Very high,1,Yes,High quality,Reading,Very high,No,Yes,Very low
+694-39-2032,25,Male,3,17,2,12,2,Moderate,Very high,Very low,Very low,4,Yes,Moderate quality,Walking or Nature Walks,Very high,Yes,No,Low
+655-55-0209,21,Female,4,26,6,7,9,High,Very high,Moderate,Moderate,5,No,High quality,Meditation,Low,Yes,No,High
+127-94-0301,19,Other,2,59,5,8,9,Very low,High,Moderate,Moderate,4,Yes,Moderate quality,Travelling,Low,Yes,Yes,High
+725-31-2595,20,Male,4,53,0,9,1,Very low,Very high,Moderate,Very low,9,No,Very high,Talking to Friends,Very high,No,Yes,Low
+685-28-8610,21,Female,0,9,7,10,1,Moderate,Very low,Moderate,Moderate,8,No,Low quality,Social Media Engagement,Very low,Yes,No,High
+729-30-6560,23,Female,3,49,8,4,8,High,Low,Very high,Moderate,5,Yes,Low quality,Reading,Very high,No,Yes,High
+821-31-0994,22,Male,0,18,4,4,1,Low,Very high,Very low,High,9,No,Moderate quality,Exercise,Very high,No,No,Very low
+814-81-7401,21,Other,2,0,7,8,10,Low,High,Very low,High,2,No,Very low quality,Watching Sports,Very low,No,No,Moderate
+102-53-4424,29,Female,4,43,8,12,0,Low,High,Very high,Very low,8,Yes,Moderate quality,Walking or Nature Walks,Very low,No,Yes,High
+383-92-3685,19,Female,1,5,3,6,7,Moderate,Low,High,Very high,6,No,Moderate quality,Talking to Friends,Very high,No,No,Moderate
+421-67-5430,26,Female,4,23,6,8,7,Low,Moderate,High,Low,9,Yes,Very high,Yoga,Low,Yes,No,High
+402-01-4786,23,Male,2,1,8,4,1,High,Very high,Moderate,Moderate,4,Yes,Moderate quality,Talking to Friends,Moderate,Yes,No,Moderate
+412-84-5105,27,Female,3,15,1,9,2,Low,Very high,Moderate,Low,7,No,Moderate quality,Talking to Friends,High,No,No,Very high
+200-18-7013,20,Male,3,21,2,9,6,Moderate,Moderate,Very high,High,10,Yes,Low quality,Watching Sports,Moderate,Yes,Yes,Moderate
+370-21-5479,20,Male,3,2,4,11,2,Moderate,Very low,Very low,High,3,No,Very high,Talking to Friends,Very low,No,Yes,Very high
+208-12-7999,20,Other,4,5,1,9,10,Very low,Low,High,High,7,No,Moderate quality,Watching Sports,Moderate,Yes,No,Moderate
+419-54-4414,20,Female,1,18,7,10,2,Moderate,High,Very low,Moderate,9,No,High quality,Talking to Friends,Very low,No,No,Low
+622-57-6873,18,Female,4,0,4,10,9,Very high,Moderate,High,Very low,10,Yes,Very high,Walking or Nature Walks,Very high,No,No,High
+808-35-0942,18,Male,3,14,3,8,5,Low,Very high,Moderate,High,7,No,Very high,Social Media Engagement,Very high,Yes,No,Low
+616-73-2063,20,Male,4,28,7,7,5,Very high,Very low,Very high,Very high,1,Yes,High quality,Meditation,High,No,No,High
+196-48-5751,24,Male,0,41,0,11,5,Very low,Very low,Low,Very low,1,No,Moderate quality,Social Media Engagement,Moderate,Yes,No,Very high
+189-42-4201,22,Male,2,13,0,7,4,Very high,Very high,Very low,Very low,4,Yes,Very low quality,Travelling,Very low,No,Yes,Low
+678-35-5150,21,Male,3,30,2,4,2,Low,Moderate,Very high,Very low,4,No,Moderate quality,Spending Time Alone,Very low,Yes,No,Low
+275-55-2472,21,Female,0,54,2,4,2,High,High,Moderate,Low,2,No,Very low quality,Yoga,High,Yes,Yes,Very low
+888-10-9349,29,Male,0,34,4,12,3,Very low,Very low,Low,Moderate,3,Yes,Very high,Yoga,Very low,No,No,Moderate
+621-13-0774,27,Female,2,54,2,4,8,Low,High,Very high,Low,6,No,Very high,Exercise,High,Yes,Yes,High
+303-77-3078,24,Male,1,16,0,7,9,High,Low,High,Moderate,7,No,Very high,Reading,High,No,No,Low
+774-08-5222,19,Non-binary,1,52,1,7,4,Very low,Very high,Moderate,High,7,Yes,Very low quality,Meditation,Low,No,Yes,High
+822-73-2624,18,Female,3,47,3,5,2,High,Very low,High,Very low,10,Yes,Moderate quality,Talking to Friends,High,Yes,No,High
+785-05-2183,29,Female,2,60,7,6,5,Moderate,High,Very high,Low,3,Yes,Moderate quality,Spending Time Alone,Very high,Yes,Yes,Low
+746-44-5218,18,Male,3,55,7,9,10,Low,High,Very low,High,3,No,Very low quality,Talking to Friends,Moderate,Yes,No,Low
+790-99-1933,19,Male,3,21,4,8,0,Very low,Very low,Very low,Low,4,No,Very high,Meditation,Very high,No,No,Moderate
+284-72-1833,28,Male,3,56,3,8,5,Moderate,Very low,Moderate,Very high,6,No,Low quality,Reading,Very low,Yes,Yes,Very high
+279-07-1790,25,Female,0,38,7,11,9,Moderate,Very low,Moderate,Low,4,Yes,High quality,Yoga,High,No,No,Very high
+216-93-6804,28,Male,1,29,6,4,6,Very high,Low,Moderate,High,3,Yes,Very high,Talking to Friends,Very high,Yes,No,Low
+562-13-2617,24,Female,3,33,7,10,7,Very low,Very high,Moderate,Moderate,4,Yes,Very high,Travelling,Moderate,Yes,No,Moderate
+267-41-4726,19,Male,0,2,0,7,9,Very high,Very high,Very low,Very high,2,Yes,Very high,Social Media Engagement,Very high,No,Yes,Very high
+240-79-0966,25,Female,2,7,6,6,2,Low,Moderate,High,High,2,No,Very high,Walking or Nature Walks,High,No,No,Very low
+332-97-6557,22,Non-binary,4,52,3,6,5,Very low,Very high,Moderate,Very high,1,Yes,Very low quality,Travelling,High,Yes,Yes,Moderate
+359-59-5634,24,Other,0,45,8,4,0,Very low,Low,Very high,Moderate,2,Yes,Very high,Exercise,High,No,No,Moderate
+652-47-2230,21,Female,4,11,6,6,3,High,Very low,Low,High,5,No,Very high,Watching Sports,Very low,No,Yes,High
+823-28-1778,23,Non-binary,1,26,8,12,2,Low,Very low,Very low,Moderate,6,No,Moderate quality,Yoga,Very low,Yes,Yes,Low
+792-33-0211,30,Male,1,20,5,10,7,Moderate,Low,Low,High,1,Yes,Low quality,Exercise,High,Yes,Yes,Very high
+719-03-2622,29,Female,3,7,7,9,1,Low,Low,Moderate,Moderate,6,Yes,Very high,Spending Time Alone,High,No,Yes,Very high
+532-25-8114,29,Female,2,36,4,7,3,Very high,Very low,Very high,Very high,2,Yes,Very low quality,Meditation,Very low,No,No,Very high
+662-04-7364,27,Female,0,27,8,11,8,Very low,Moderate,Moderate,Very low,4,No,High quality,Travelling,Low,No,No,Very low
+894-36-7236,20,Female,4,1,5,4,10,Very high,Very high,Very high,Low,3,Yes,Very low quality,Social Media Engagement,Very high,No,No,Moderate
+731-27-1490,29,Non-binary,4,54,1,5,8,Very high,Very low,Very high,Moderate,1,No,Low quality,Reading,Very high,No,No,Very low
+669-90-1482,20,Male,4,48,7,9,4,Very high,Very high,Moderate,Low,10,No,Very low quality,Yoga,High,Yes,No,Very low
+440-16-4165,24,Male,3,24,6,12,5,Low,Low,Very low,Low,7,Yes,Very high,Reading,Low,No,No,Moderate
+251-96-3634,24,Female,1,50,0,6,5,Very high,Very low,Very high,Low,5,Yes,Very high,Talking to Friends,Very low,Yes,Yes,Low
+181-12-1436,30,Male,3,45,2,6,0,Moderate,Very low,Very low,Very low,8,No,Low quality,Yoga,Low,No,No,Very high
+765-85-9339,18,Male,3,51,7,6,6,High,Very low,Very high,Moderate,10,Yes,Moderate quality,Meditation,Low,No,No,Very low
+540-74-9445,27,Female,4,47,6,6,8,Moderate,High,High,Low,1,No,Very high,Travelling,Moderate,No,Yes,Low
+463-46-8616,19,Male,3,32,6,11,10,Moderate,High,Low,Low,4,Yes,Very low quality,Spending Time Alone,High,Yes,Yes,Very high
+860-99-6638,19,Female,1,40,4,5,0,Low,Moderate,Low,Low,10,Yes,High quality,Yoga,Very low,Yes,Yes,Moderate
+472-36-1084,29,Female,0,5,6,10,9,Low,Very high,Very low,Low,10,Yes,Very high,Watching Sports,Very high,Yes,No,Very low
+712-51-0033,28,Female,3,18,3,4,7,Low,Very high,Very low,Very high,1,No,Very high,Meditation,Very low,No,No,Low
+426-96-1187,28,Female,0,56,1,6,1,High,Low,High,Moderate,6,Yes,High quality,Walking or Nature Walks,Very low,Yes,No,Moderate
+198-24-0404,26,Male,3,37,3,5,10,High,Moderate,High,Moderate,6,Yes,Very low quality,Spending Time Alone,High,Yes,Yes,Very high
+231-51-2392,23,Male,0,32,0,11,7,Very high,Low,Moderate,High,7,Yes,Moderate quality,Walking or Nature Walks,High,Yes,Yes,Low
+504-41-0664,21,Female,3,43,4,12,9,Very low,Very low,Low,Very high,5,No,Very low quality,Talking to Friends,Very high,Yes,No,Moderate
+523-26-1959,18,Male,0,19,3,10,9,Low,Very low,Moderate,Very high,7,No,Very high,Spending Time Alone,Low,Yes,Yes,Moderate
+488-87-7169,24,Male,4,29,6,8,1,Low,Very high,Moderate,Very high,2,Yes,Low quality,Travelling,Very low,Yes,No,Very high
+787-23-6149,18,Male,4,22,8,10,1,Very high,Low,High,Very low,2,No,Low quality,Watching Sports,High,Yes,No,Very high
+650-36-5944,18,Male,2,24,1,11,0,Very low,Very low,Very high,Very high,5,Yes,Very high,Watching Sports,High,No,No,Very high
+850-50-5993,30,Male,2,0,1,7,4,Low,Very low,Very high,Low,6,Yes,High quality,Travelling,Very low,No,No,Low
+344-48-6320,19,Male,4,1,4,4,7,Moderate,High,Very low,Very high,8,Yes,Very low quality,Yoga,Very low,No,Yes,Very high
+267-85-9067,29,Female,0,41,7,11,8,Moderate,High,Very high,Very high,10,Yes,Low quality,Walking or Nature Walks,Low,Yes,Yes,High
+445-01-9008,18,Female,4,29,2,12,2,Very high,Very low,Very low,Moderate,10,No,High quality,Social Media Engagement,Low,Yes,Yes,Low
+587-06-7007,23,Female,0,43,5,12,9,Low,High,Very low,Moderate,4,Yes,Moderate quality,Walking or Nature Walks,Moderate,No,No,Very high
+412-61-2951,26,Male,0,25,5,5,1,Very high,Very high,Very high,Moderate,7,No,Moderate quality,Social Media Engagement,Very low,Yes,Yes,Moderate
+895-64-7527,18,Female,4,8,5,9,9,High,Low,High,Very high,3,Yes,High quality,Travelling,Low,No,No,High
+634-13-9113,21,Female,3,1,2,4,5,Very low,Low,Low,Very low,9,Yes,High quality,Meditation,Low,No,No,High
+897-73-6775,29,Female,3,60,1,4,9,Very low,Very high,High,Low,1,Yes,Very high,Watching Sports,High,Yes,No,Low
+291-38-6668,29,Male,1,48,2,8,10,Low,Moderate,Low,High,5,No,Very low quality,Exercise,Very high,Yes,No,Very high
+861-23-4943,24,Male,3,35,5,12,3,Low,Low,Moderate,Very high,2,No,Low quality,Meditation,Very high,Yes,Yes,Very high
+771-43-8087,27,Female,1,50,4,6,4,Moderate,Moderate,Very high,High,5,Yes,Low quality,Exercise,Very low,Yes,Yes,Moderate
+896-76-6435,29,Female,2,19,6,5,9,Very high,Very high,Very high,Very high,2,No,Low quality,Travelling,Low,No,No,Very low
+210-48-6696,25,Other,3,16,6,4,7,Very low,Very high,Very low,High,6,Yes,Very high,Talking to Friends,Very high,Yes,Yes,Very high
+590-51-5779,21,Female,0,36,0,9,10,Very low,Moderate,High,Moderate,3,No,Low quality,Meditation,Very low,Yes,Yes,Moderate
+857-45-6864,22,Female,2,50,6,6,9,Very high,Very high,Low,Moderate,4,Yes,Very high,Exercise,Moderate,No,No,Very high
+146-61-2919,28,Male,2,38,8,6,9,Moderate,Very high,High,Very high,2,Yes,Low quality,Watching Sports,Very high,Yes,No,Low
+621-24-8028,24,Female,3,32,4,4,10,Very low,Very high,High,High,8,No,High quality,Reading,High,Yes,No,Low
+820-39-6059,21,Female,1,49,0,5,3,Very low,Very low,Moderate,Moderate,5,No,Low quality,Spending Time Alone,Low,Yes,No,High
+654-40-1059,30,Other,1,16,1,12,5,Moderate,Very low,Very high,Moderate,2,No,Moderate quality,Social Media Engagement,Moderate,No,No,Moderate
+691-34-7594,20,Male,1,36,1,10,7,Moderate,High,Moderate,Moderate,6,Yes,Very high,Yoga,Very low,No,Yes,Very high
+294-22-0217,27,Male,4,2,1,11,4,High,Very high,Moderate,Very high,10,No,Low quality,Spending Time Alone,Moderate,Yes,Yes,Very low
+620-14-3348,19,Male,3,60,2,6,5,Low,High,Low,High,8,No,High quality,Reading,Very high,Yes,Yes,Moderate
+586-87-3316,19,Female,0,38,3,5,6,Very low,Moderate,Moderate,Moderate,10,Yes,Low quality,Travelling,Very high,Yes,No,Moderate
+195-34-6537,24,Female,2,48,6,12,9,Very low,Very high,Very low,High,1,Yes,Very high,Travelling,Very high,No,Yes,Moderate
+606-64-6926,25,Female,0,38,4,8,7,Very high,Moderate,Moderate,Very low,5,No,High quality,Meditation,Low,No,No,Moderate
+390-91-0103,26,Female,3,17,1,6,8,Low,Very high,Low,Low,5,Yes,Very low quality,Yoga,High,Yes,Yes,Very high
+366-36-9831,23,Female,4,43,1,7,4,High,Very low,Very low,Very low,7,Yes,Moderate quality,Spending Time Alone,Low,Yes,Yes,Moderate
+478-75-3530,25,Male,4,46,4,11,6,High,Very high,High,Very low,3,No,Low quality,Walking or Nature Walks,Moderate,No,Yes,Low
+140-30-3552,29,Female,1,44,2,5,2,Low,High,Low,High,2,No,Low quality,Travelling,Very low,Yes,Yes,Low
+506-21-6440,19,Female,2,8,7,12,5,Moderate,Low,High,Moderate,7,Yes,Moderate quality,Meditation,Very low,No,Yes,Moderate
+620-66-8893,19,Female,1,11,8,12,2,Very low,Very high,Low,Moderate,6,No,Very low quality,Reading,Very high,Yes,No,Moderate
+586-34-3444,25,Female,1,51,2,7,6,Very high,Low,Low,Very low,10,Yes,Very high,Social Media Engagement,Moderate,Yes,No,High
+605-15-7413,24,Male,4,43,6,12,5,High,Very low,Very high,Low,4,No,Very high,Social Media Engagement,Low,No,No,Low
+367-45-6616,26,Female,2,34,2,9,3,Moderate,Moderate,Very high,Low,5,No,Very low quality,Reading,Low,Yes,No,Low
+126-08-5321,18,Male,4,16,4,12,5,Low,Low,Moderate,Low,10,Yes,Very low quality,Travelling,Very high,No,Yes,Low
+318-60-4312,24,Female,1,58,6,5,3,Low,Very high,Low,Low,1,No,Very high,Watching Sports,Very high,No,No,High
+487-96-1364,22,Female,3,32,2,11,9,High,Moderate,Low,High,2,No,Moderate quality,Social Media Engagement,Very low,Yes,Yes,Very high
+264-63-9878,19,Other,3,5,5,6,2,Very low,Low,Very low,Very high,4,No,High quality,Social Media Engagement,High,Yes,No,Moderate
+472-15-8341,26,Female,3,13,2,7,3,Very low,Moderate,Moderate,Very high,2,Yes,Very high,Travelling,Low,No,Yes,Moderate
+540-08-7969,29,Female,4,32,4,10,10,High,High,Very low,High,8,No,Low quality,Walking or Nature Walks,Moderate,Yes,Yes,Low
+139-17-3617,25,Female,4,33,5,4,6,Very high,High,Very high,Moderate,9,No,Low quality,Watching Sports,Low,No,No,High
+770-07-2386,22,Male,3,29,0,12,1,Low,Low,Very low,High,6,Yes,Low quality,Spending Time Alone,Very low,No,Yes,Very high
+233-88-7541,18,Female,0,48,1,4,0,High,Very low,Very low,Very low,10,Yes,Very high,Talking to Friends,Low,Yes,Yes,Low
+758-45-8170,24,Female,0,21,7,10,8,Moderate,Very high,Very high,Moderate,10,Yes,Moderate quality,Social Media Engagement,Moderate,Yes,Yes,High
+216-56-3702,23,Other,1,17,2,9,3,Very high,Low,Very low,Moderate,9,Yes,Very low quality,Walking or Nature Walks,Low,Yes,Yes,Very high
+526-42-6686,30,Male,0,5,5,11,5,Low,Very high,High,Very high,10,No,Very high,Social Media Engagement,High,Yes,No,Very low
+726-02-8928,25,Female,0,25,1,5,6,High,Very low,Moderate,Moderate,6,Yes,High quality,Travelling,Low,Yes,Yes,Very low
+409-15-5570,22,Male,0,16,8,5,5,Very high,Very high,High,Moderate,4,Yes,High quality,Reading,Moderate,Yes,Yes,Very low
+871-72-2085,25,Male,2,2,8,6,1,High,Very low,Moderate,Low,1,No,Moderate quality,Travelling,Very high,No,No,Moderate
+711-96-0039,25,Female,2,21,7,9,0,Very low,Very high,Very low,Very low,9,No,High quality,Spending Time Alone,High,Yes,Yes,Low
+629-74-5325,29,Female,3,3,4,9,7,Very low,Low,Low,Very low,6,Yes,High quality,Yoga,Very high,No,No,High
+191-76-1176,22,Other,2,0,2,6,3,Low,Very high,Moderate,Moderate,6,No,High quality,Spending Time Alone,Very high,Yes,Yes,Very low
+511-19-9689,26,Female,0,21,0,10,0,Very low,Moderate,Moderate,Low,10,Yes,Low quality,Travelling,Very low,No,Yes,High
+817-56-1216,30,Other,1,22,0,7,3,Very low,High,Very high,Low,4,Yes,Moderate quality,Yoga,Very low,No,Yes,High
+890-06-6056,19,Male,2,4,3,12,2,Moderate,Moderate,Very low,Moderate,10,No,Low quality,Watching Sports,Moderate,No,Yes,Low
+568-72-9492,26,Female,0,18,7,4,4,High,Very high,Moderate,Moderate,9,Yes,Low quality,Yoga,Very high,No,Yes,Very low
+445-18-5494,20,Male,2,37,2,6,6,Very low,Moderate,Very high,High,6,Yes,Low quality,Spending Time Alone,Low,Yes,Yes,High
+323-01-0451,26,Female,3,39,1,4,6,Very high,High,Low,Low,5,No,Moderate quality,Social Media Engagement,Very low,Yes,Yes,Low
+360-64-8328,26,Male,3,34,0,9,9,Very low,Very low,High,Moderate,1,No,Very high,Spending Time Alone,Very low,No,No,High
+365-22-3619,19,Female,0,36,1,4,0,High,Very high,Very low,High,8,No,Very low quality,Travelling,Moderate,No,Yes,Low
+565-92-5987,25,Male,0,52,4,7,9,Moderate,Low,Very low,High,3,No,Very low quality,Walking or Nature Walks,Very low,No,Yes,Very low
+774-41-4155,27,Male,4,8,7,8,1,Very low,Low,Low,Low,6,No,High quality,Walking or Nature Walks,Moderate,Yes,Yes,Very low
+865-88-4728,24,Female,3,55,6,9,10,Very high,High,High,Very high,7,No,Very low quality,Spending Time Alone,Very low,Yes,Yes,Moderate
+140-37-3029,25,Male,2,45,7,4,4,Very high,Very high,Very high,Low,6,No,Very high,Meditation,High,Yes,No,Moderate
+221-70-4223,28,Male,2,33,8,4,0,Very low,Low,Low,Very high,9,No,Very low quality,Reading,Very high,No,No,Moderate
+729-02-5651,28,Female,1,56,5,11,7,Very high,High,Very low,Very low,9,Yes,Low quality,Spending Time Alone,Very low,Yes,Yes,Low
+765-72-6831,25,Male,0,35,4,10,8,Very low,Moderate,High,Very low,6,Yes,High quality,Travelling,High,No,Yes,Very high
+704-34-2747,25,Female,1,46,2,4,2,Very low,Very low,Very low,Moderate,8,Yes,Moderate quality,Spending Time Alone,Moderate,No,Yes,Low
+690-93-7394,24,Male,1,3,7,6,5,Very low,Very low,High,Low,7,Yes,Very low quality,Social Media Engagement,Moderate,Yes,Yes,Very low
+487-69-5401,25,Female,2,8,8,11,1,Low,Very high,Moderate,Moderate,7,No,Very low quality,Reading,Moderate,No,Yes,Moderate
+207-60-0958,25,Male,4,44,5,12,7,Very high,Very low,Very low,Very low,2,Yes,Very high,Meditation,High,Yes,No,Very low
+869-02-9564,18,Male,4,59,6,8,1,Very high,High,Moderate,High,6,No,High quality,Exercise,High,No,No,High
+447-11-5816,18,Male,3,57,7,5,2,Moderate,Very low,Very high,Very high,1,No,Moderate quality,Travelling,Low,Yes,Yes,Very low
+228-62-9891,19,Male,3,27,7,9,4,High,Low,Very low,Very high,8,Yes,Moderate quality,Yoga,Very low,Yes,No,High
+713-31-0160,27,Female,0,23,3,10,4,Moderate,Low,Very low,Very high,2,No,High quality,Spending Time Alone,Very low,Yes,No,Low
+536-46-2617,26,Other,0,12,6,10,9,Moderate,High,Low,Very high,8,No,Very low quality,Travelling,Very high,No,No,Very low
+234-47-0088,29,Male,0,48,7,10,7,Very high,Moderate,Very high,Very high,1,No,Low quality,Watching Sports,Moderate,No,Yes,Moderate
+701-16-4276,18,Male,0,27,2,7,2,Very high,Low,High,High,8,No,Moderate quality,Spending Time Alone,High,No,No,Low
+436-21-2987,24,Male,1,46,5,4,10,High,Very high,Moderate,Low,2,Yes,Low quality,Travelling,High,No,Yes,Moderate
+688-07-0382,18,Male,4,3,1,5,6,Very high,Very high,Moderate,Moderate,2,No,High quality,Social Media Engagement,High,No,No,Low
+421-55-9607,30,Female,1,6,8,4,2,High,Very high,Low,Low,3,Yes,Low quality,Yoga,Very low,No,No,Very high
+615-79-8440,24,Female,2,53,4,7,2,Moderate,Low,Low,Moderate,2,No,Low quality,Travelling,Very low,Yes,No,Very low
+450-60-6395,30,Male,0,35,3,11,8,Low,High,Low,Low,5,No,Moderate quality,Watching Sports,Very high,Yes,Yes,Very high
+118-06-0554,25,Male,0,20,2,10,2,High,Very high,Moderate,High,1,No,Low quality,Travelling,Very high,No,No,Very low
+343-91-1894,30,Female,3,35,3,5,8,Moderate,Low,High,High,7,No,Low quality,Reading,Very high,No,No,Very high
+438-76-7174,26,Female,2,15,8,7,5,Very high,High,Moderate,Very low,10,Yes,Low quality,Travelling,Very low,Yes,No,Moderate
+221-35-2318,20,Female,1,32,2,5,7,Very low,Very low,High,High,4,No,Very high,Watching Sports,Very high,Yes,No,High
+864-86-1546,22,Male,3,49,4,5,8,High,Very low,Very high,Moderate,2,Yes,Very high,Watching Sports,High,No,Yes,Very high
+778-29-7908,20,Male,3,30,2,11,5,Low,Very high,High,Moderate,7,No,Low quality,Yoga,Low,No,Yes,Very high
+288-35-3562,27,Female,4,39,8,8,5,Moderate,High,Low,High,1,No,Low quality,Yoga,Low,No,Yes,Low
+114-30-7352,24,Female,4,10,5,11,3,Low,Very low,Very high,Very high,2,No,High quality,Social Media Engagement,Low,Yes,Yes,Low
+320-25-0987,22,Female,0,36,7,6,2,Very high,Moderate,Low,Very high,6,No,Very low quality,Travelling,Very low,No,No,Moderate
+437-86-5614,26,Female,4,59,7,10,4,High,Low,Low,Low,8,Yes,Moderate quality,Travelling,Very high,No,Yes,Very high
+481-51-4441,24,Female,2,16,3,10,2,Very high,Moderate,Very high,Very low,2,No,High quality,Spending Time Alone,High,Yes,Yes,High
+148-57-6730,30,Male,3,47,4,5,0,Very high,Low,Low,Very low,3,Yes,Low quality,Meditation,Very high,Yes,Yes,Very low
+254-22-6665,21,Female,0,33,1,12,2,Very low,High,Very low,Moderate,2,Yes,Very high,Exercise,Moderate,No,No,Low
+845-38-6519,25,Other,4,8,5,4,10,Very low,Very high,Very low,Very low,8,Yes,Moderate quality,Reading,Very low,No,No,Moderate
+379-65-0243,30,Female,4,12,5,11,8,Moderate,Very high,Very high,Moderate,4,No,High quality,Exercise,Low,Yes,No,High
+522-34-7284,30,Female,1,15,0,8,3,Moderate,Very high,Moderate,High,7,Yes,High quality,Talking to Friends,Low,Yes,No,Very high
+565-02-4043,26,Male,4,0,5,8,5,Low,Low,Very low,High,4,Yes,Very low quality,Social Media Engagement,Low,No,No,Very low
+145-37-1963,20,Other,2,32,3,11,1,Low,Moderate,Low,Low,10,No,Very high,Exercise,Moderate,Yes,Yes,High
+122-25-1925,26,Female,1,53,5,7,7,Moderate,Low,Low,High,1,No,Very low quality,Talking to Friends,Moderate,Yes,No,Moderate
+393-27-3064,28,Female,1,2,6,8,3,Low,Low,High,High,9,No,Moderate quality,Spending Time Alone,High,Yes,Yes,High
+705-52-8566,25,Female,0,53,5,8,3,Very high,Very low,Very low,Moderate,2,Yes,Very low quality,Social Media Engagement,Very high,No,No,Moderate
+699-31-2060,19,Female,2,35,3,7,6,Very low,Very high,High,Low,2,No,Very low quality,Reading,High,Yes,Yes,High
+221-29-3352,18,Male,1,43,7,6,5,Very low,Very high,Low,High,7,No,Very high,Travelling,High,No,No,Very low
+171-13-5095,19,Female,4,56,5,11,5,High,Very high,High,Very low,9,Yes,Low quality,Exercise,Very low,Yes,No,Very high
+656-32-4795,23,Male,1,8,6,6,2,Moderate,Moderate,Moderate,Moderate,1,No,Very low quality,Spending Time Alone,Low,No,No,Moderate
+645-66-4118,20,Male,2,14,8,8,0,High,Very high,Very low,Very high,2,No,Very high,Walking or Nature Walks,Very low,No,Yes,Moderate
+288-67-2367,21,Female,4,55,1,10,3,High,Very low,Very high,Very low,5,No,Moderate quality,Meditation,High,No,Yes,Very low
+420-20-2196,27,Other,2,39,1,6,1,Moderate,Very low,Low,Very low,6,No,High quality,Talking to Friends,Very low,No,Yes,High
+615-50-9853,19,Male,3,3,0,10,3,High,High,Moderate,High,8,No,Very low quality,Walking or Nature Walks,Very high,No,Yes,Very low
+518-71-3190,28,Female,3,20,2,8,6,Very high,Moderate,Low,Very high,4,Yes,Very low quality,Reading,Very low,Yes,Yes,High
+420-91-7446,20,Female,3,50,3,4,3,Moderate,High,Low,Very high,8,Yes,High quality,Spending Time Alone,Low,No,No,Moderate
+557-78-4588,20,Male,4,47,7,9,2,Very low,High,Very low,High,4,Yes,Very low quality,Spending Time Alone,High,No,No,Moderate
+203-94-0930,22,Male,3,58,0,6,6,Moderate,Very high,Moderate,Moderate,6,Yes,Very low quality,Meditation,Very high,No,Yes,Very high
+328-33-1314,30,Female,3,2,3,4,10,Moderate,Very high,Very high,Very high,2,No,Moderate quality,Meditation,Low,Yes,No,Very low
+806-02-8150,27,Male,2,26,0,9,2,Very high,Very low,Very high,Very low,6,No,Very low quality,Walking or Nature Walks,High,No,No,Very high
+282-41-7702,30,Female,3,59,3,4,6,Very low,High,Very high,Moderate,3,Yes,Very high,Social Media Engagement,Very low,No,No,Very high
+754-90-7661,18,Male,4,46,6,11,6,Very low,Very high,Low,Moderate,5,No,High quality,Exercise,Very low,Yes,No,Very high
+571-09-2803,25,Male,0,12,5,10,2,Low,Low,Very low,Very high,10,Yes,Moderate quality,Travelling,High,No,Yes,Very low
+795-37-4782,30,Female,1,27,7,11,2,High,Low,Moderate,Moderate,9,No,Very low quality,Watching Sports,Very low,Yes,Yes,Very high
+717-46-4687,30,Female,4,25,1,9,5,Very low,High,Very high,Moderate,2,Yes,Very low quality,Meditation,Low,Yes,Yes,Very high
+531-35-5421,23,Male,2,24,6,6,5,Low,Low,Very high,Low,10,No,Low quality,Yoga,Very low,No,No,Very high
+727-06-5275,21,Male,3,56,4,11,6,Moderate,Moderate,Very high,Very high,5,No,Very low quality,Meditation,Low,Yes,No,Moderate
+810-17-3394,20,Male,0,2,8,9,9,Very high,Very low,High,Very low,10,No,Very high,Watching Sports,Very low,No,Yes,High
+378-69-3253,29,Male,4,27,4,7,0,Moderate,Moderate,Moderate,Low,3,No,Very low quality,Walking or Nature Walks,Moderate,No,Yes,Low
+615-18-5641,18,Other,3,7,0,8,9,Low,Low,Moderate,Moderate,5,Yes,Moderate quality,Social Media Engagement,Low,Yes,Yes,Very low
+698-34-8160,25,Male,3,17,1,4,1,Very high,Low,Very high,Very low,2,Yes,High quality,Yoga,Low,No,No,Low
+383-96-7385,18,Female,4,30,1,4,4,High,Low,Very high,Moderate,6,Yes,Moderate quality,Talking to Friends,Low,Yes,No,Moderate
+702-64-1654,30,Male,3,47,8,12,8,Very low,Very low,Very low,Low,1,No,Very high,Social Media Engagement,Low,No,No,Low
+740-09-9764,28,Other,1,34,4,11,8,Low,Low,Very low,Moderate,4,Yes,Very high,Watching Sports,Very high,Yes,No,Moderate
+326-55-5707,25,Female,1,1,5,6,10,Very high,High,High,Very low,6,Yes,High quality,Social Media Engagement,Very low,No,No,Very low
+320-56-4479,18,Other,4,14,2,5,5,Very high,High,Very high,Moderate,3,Yes,Very low quality,Social Media Engagement,High,Yes,No,High
+383-97-0460,29,Female,0,14,5,10,7,Moderate,Very low,Very high,Very high,9,Yes,Very high,Spending Time Alone,High,No,No,Very low
+738-49-0188,22,Male,0,55,2,5,3,Low,Low,Very low,High,2,No,Low quality,Yoga,Low,Yes,No,Moderate
+711-55-4152,23,Male,2,57,2,4,2,Very high,Very low,Moderate,Very low,5,No,High quality,Meditation,Low,Yes,Yes,Moderate
+176-78-6541,21,Female,1,7,5,11,7,High,High,High,High,2,No,High quality,Watching Sports,Moderate,Yes,No,High
+781-40-2585,21,Male,3,33,1,7,1,Moderate,Very high,Low,Very high,1,Yes,Low quality,Yoga,Moderate,Yes,Yes,Moderate
+499-98-4339,28,Female,4,58,7,7,8,Moderate,Low,Very low,High,2,No,High quality,Walking or Nature Walks,Low,Yes,No,Low
+605-26-6514,23,Other,3,34,7,5,3,Low,Low,Low,Moderate,3,No,Moderate quality,Reading,Low,No,No,Very low
+586-80-7262,22,Female,0,22,0,12,8,Very low,Moderate,Very high,Low,3,Yes,High quality,Walking or Nature Walks,High,No,Yes,High
+271-48-3454,19,Male,0,8,2,7,10,Very high,Very high,High,High,7,No,Very low quality,Exercise,Low,No,Yes,Very high
+209-98-0785,19,Female,3,22,4,8,2,Low,Moderate,Very low,Moderate,4,Yes,Very low quality,Reading,Very low,Yes,No,Low
+443-31-3477,26,Other,3,3,0,11,4,High,Moderate,Low,Very high,8,Yes,Moderate quality,Travelling,High,Yes,No,Low
+519-06-1329,30,Other,3,3,4,10,0,Very high,Moderate,Very low,Moderate,5,Yes,Very high,Social Media Engagement,Very low,No,Yes,High
+804-52-3208,24,Other,4,16,7,10,9,Very low,Very low,High,Very low,10,No,High quality,Watching Sports,Moderate,Yes,Yes,High
+481-77-7907,27,Male,2,40,4,12,10,Very low,Low,High,Very low,7,No,Very high,Watching Sports,Very low,Yes,Yes,Very low
+674-98-1276,20,Female,0,20,8,11,7,Moderate,Very high,Moderate,Low,9,No,Moderate quality,Meditation,High,No,No,Moderate
+707-05-8481,27,Female,4,23,4,8,5,Moderate,High,Very low,Very low,3,No,Very high,Social Media Engagement,High,Yes,Yes,Moderate
+325-94-1580,18,Female,1,18,8,10,5,High,Very low,Moderate,High,7,Yes,Very high,Watching Sports,Moderate,Yes,Yes,Very low
+752-96-2019,26,Female,4,41,0,5,1,Very low,Very low,Moderate,Very high,9,No,High quality,Travelling,Very low,Yes,No,High
+428-78-6391,21,Male,0,36,8,5,5,Low,Moderate,Very low,Very low,5,Yes,Moderate quality,Reading,Moderate,No,No,Low
+464-11-5678,22,Female,0,43,8,4,3,High,Very low,Very low,Moderate,1,No,Moderate quality,Meditation,Low,Yes,No,Moderate
+651-96-1453,20,Male,4,12,6,4,3,High,Very high,Very low,Very low,6,Yes,Very high,Yoga,Very low,Yes,Yes,Low
+530-09-1717,23,Male,3,17,4,9,2,Very high,Moderate,Moderate,High,7,No,Very high,Travelling,High,Yes,Yes,High
+309-47-7464,28,Female,3,10,2,4,4,Low,High,High,High,4,Yes,Very low quality,Spending Time Alone,Very high,No,Yes,Very high
+334-92-9954,29,Male,3,35,8,7,6,Low,Moderate,Very low,Low,8,No,Moderate quality,Social Media Engagement,Very high,No,No,Moderate
+463-37-4141,20,Female,2,13,7,12,0,High,Moderate,Moderate,Low,6,Yes,Moderate quality,Talking to Friends,Very high,No,Yes,High
+788-73-1307,25,Female,0,52,2,11,9,Moderate,Very low,High,Low,10,No,Moderate quality,Meditation,High,Yes,No,Low
+892-74-2771,24,Male,3,20,7,12,7,Very low,Low,Moderate,Very high,5,No,Very low quality,Reading,Low,No,Yes,High
+241-23-6708,25,Female,4,55,3,9,3,Very high,Very low,Very low,High,7,Yes,Moderate quality,Walking or Nature Walks,Low,Yes,Yes,Moderate
+545-56-1934,26,Female,0,30,1,10,7,Very high,Low,Moderate,Moderate,10,Yes,High quality,Yoga,Very high,Yes,Yes,Very low
+477-22-8639,26,Female,1,12,3,8,5,Moderate,Moderate,Very low,High,9,No,Very low quality,Reading,Moderate,No,Yes,Very low
+335-88-9255,26,Female,4,38,3,9,0,High,Very high,Low,High,8,No,Moderate quality,Reading,Moderate,Yes,No,Very high
+202-17-3500,20,Male,0,54,5,8,1,Low,Very high,Low,Very low,8,No,Moderate quality,Yoga,Very low,No,No,Very high
+523-31-2613,20,Male,0,37,5,6,8,High,Very low,Moderate,Moderate,4,Yes,Very high,Reading,Very high,Yes,No,Very high
+254-42-8904,29,Female,4,50,7,12,6,High,Low,Very low,Very high,2,No,Very low quality,Walking or Nature Walks,High,No,No,High
+799-05-5204,27,Male,2,47,7,6,6,Low,Very high,Very low,High,6,Yes,Low quality,Spending Time Alone,Moderate,Yes,No,Low
+390-16-0228,23,Female,1,9,8,8,5,Low,High,Very high,High,1,Yes,Very high,Talking to Friends,Low,Yes,No,Very low
+208-48-5788,28,Female,4,2,3,5,8,Very high,High,High,Moderate,9,Yes,Low quality,Watching Sports,Very high,Yes,No,Very high
+890-19-8390,21,Female,3,1,2,12,2,Very high,Low,Very high,Low,2,Yes,Very high,Yoga,Moderate,Yes,No,Moderate
+437-37-2214,27,Female,1,60,5,6,9,Moderate,Moderate,Low,Very high,8,No,Very high,Reading,Very high,Yes,No,Moderate
+110-72-8540,29,Other,0,58,6,7,5,Very low,Very low,High,High,3,Yes,Moderate quality,Yoga,Moderate,Yes,No,Moderate
+579-55-4938,27,Other,0,27,2,7,5,Very high,Moderate,Very high,Moderate,3,No,Very high,Walking or Nature Walks,Very high,Yes,No,Very low
+466-18-6728,23,Female,3,2,8,10,5,Very low,Very low,Moderate,Very high,6,Yes,Moderate quality,Meditation,Low,No,No,Very low
+450-92-7163,30,Female,0,59,8,9,7,Very low,Very low,High,Very high,10,Yes,Very high,Social Media Engagement,Moderate,Yes,No,Very low
+305-74-1381,19,Male,1,35,5,11,0,Low,Low,High,High,8,No,Very high,Reading,Moderate,No,Yes,Low
+479-46-7256,18,Other,0,24,6,10,6,Low,Moderate,Moderate,High,7,No,Very low quality,Watching Sports,Moderate,Yes,No,Moderate
+354-85-7597,27,Male,1,59,8,9,3,High,Low,Moderate,Very low,5,Yes,High quality,Reading,Very high,Yes,Yes,Very low
+561-12-6582,25,Male,3,3,8,7,6,Low,Very low,Very low,High,9,No,Very high,Social Media Engagement,High,No,No,Low
+851-42-5437,19,Female,4,49,5,12,3,Low,Very high,Very low,Moderate,5,No,Very low quality,Talking to Friends,Very high,No,Yes,Moderate
+382-54-7314,27,Male,2,35,5,10,0,Very high,Very high,Moderate,High,9,No,Very high,Watching Sports,Moderate,No,Yes,High
+550-68-8072,23,Male,4,53,8,10,7,Very high,Very high,Very high,Very low,10,Yes,Very low quality,Reading,High,No,No,Low
+888-49-6708,20,Male,0,5,7,4,4,Very high,Very low,Very high,Moderate,10,Yes,High quality,Yoga,Very high,No,Yes,High
+593-90-7730,30,Male,4,36,4,8,0,Very high,Very low,Very high,High,10,No,High quality,Spending Time Alone,Moderate,Yes,Yes,Very high
+309-75-5842,19,Male,2,14,3,4,8,Moderate,Very high,Low,Low,3,No,Very high,Watching Sports,Very low,No,No,Very high
+858-22-8290,30,Male,1,39,7,10,5,Very low,Moderate,Moderate,Very low,5,Yes,Very high,Reading,Very low,No,No,Very low
+894-23-4350,26,Female,1,19,4,4,6,High,High,Very low,Low,5,Yes,Moderate quality,Social Media Engagement,Very high,Yes,Yes,Very low
+839-24-2141,23,Male,4,43,4,12,9,Low,Very high,Low,Very low,9,Yes,High quality,Reading,Very low,No,Yes,Low
+783-83-0580,28,Other,4,4,7,6,7,Low,Very high,Moderate,Very high,8,No,Moderate quality,Exercise,Very high,Yes,Yes,Low
+858-67-4388,29,Female,2,42,2,6,1,Low,Moderate,Very high,Low,7,Yes,High quality,Social Media Engagement,Very high,Yes,No,Moderate
+744-22-9388,30,Male,3,25,6,11,2,Very high,Very high,High,Low,3,Yes,Very high,Travelling,High,Yes,Yes,Very high
+762-39-4942,18,Male,1,20,4,4,1,Low,Moderate,Very low,Low,10,No,Low quality,Watching Sports,Low,No,Yes,High
+463-52-5345,29,Female,2,48,2,7,1,Low,Low,Moderate,High,2,Yes,Very low quality,Travelling,Low,Yes,No,Low
+392-14-8873,23,Male,2,51,0,9,8,Very low,Very high,Very low,Very high,4,Yes,Very high,Reading,Very low,No,Yes,Moderate
+789-40-6037,24,Male,1,35,4,5,8,Moderate,Low,High,High,7,Yes,High quality,Travelling,High,No,Yes,Very low
+136-03-8608,22,Male,1,32,7,8,6,Low,Moderate,Low,Moderate,8,Yes,Very low quality,Travelling,Very low,Yes,Yes,Low
+513-74-3727,24,Male,2,27,2,10,9,Low,Moderate,High,High,3,Yes,High quality,Yoga,Moderate,Yes,No,Low
+668-31-1758,19,Female,4,3,8,12,7,Very low,Low,Low,Very low,8,No,Very low quality,Exercise,Very high,Yes,No,Moderate
+729-58-5962,24,Male,3,48,0,7,5,Low,Very high,Moderate,Moderate,4,Yes,Very low quality,Travelling,High,No,Yes,High
+312-59-9234,24,Female,1,54,1,8,3,Moderate,Very high,Moderate,Very high,9,No,Very low quality,Yoga,Moderate,Yes,Yes,Low
+146-66-6851,20,Male,0,15,2,11,10,Very high,Very high,High,High,5,Yes,Very low quality,Travelling,High,No,No,High
+864-73-0913,21,Male,3,0,7,4,3,High,Moderate,High,Very high,10,No,Very high,Yoga,Very high,Yes,Yes,Low
+897-17-0811,18,Female,0,4,1,6,10,High,Very low,High,Low,7,Yes,Very low quality,Social Media Engagement,Very low,No,No,Low
+488-51-3997,22,Female,4,32,6,5,7,Very low,Low,Very low,Very low,2,Yes,Very high,Watching Sports,Low,No,No,Very high
+251-46-4115,26,Non-binary,3,12,3,7,4,Low,Low,Very high,Moderate,4,No,Low quality,Walking or Nature Walks,High,No,No,Moderate
+110-77-5199,26,Male,2,26,6,5,3,Very high,Low,Very low,Very high,6,No,Low quality,Reading,Moderate,No,No,Very low
+337-38-5119,18,Non-binary,1,43,1,10,1,Very high,Moderate,Moderate,Very low,7,No,High quality,Reading,Low,Yes,No,Moderate
+652-68-4139,21,Male,0,10,0,5,9,Moderate,Very low,High,Low,6,No,Moderate quality,Yoga,Moderate,No,Yes,Moderate
+389-50-2944,30,Female,0,25,5,9,8,Very low,Low,Very low,Low,2,No,Low quality,Travelling,Low,No,Yes,Very high
+757-52-0603,30,Male,4,8,6,4,7,Very high,Very high,Very low,High,3,Yes,High quality,Yoga,High,No,No,Moderate
+276-75-5554,29,Other,4,0,2,5,1,High,Very high,Low,Low,6,Yes,Very high,Social Media Engagement,Moderate,No,No,High
+421-35-8280,30,Male,0,44,4,11,5,Very high,Very high,Very low,Very high,2,Yes,Low quality,Watching Sports,Very low,No,Yes,Low
+637-82-3471,23,Male,4,31,8,11,5,High,High,Moderate,High,7,No,Moderate quality,Reading,Very high,Yes,No,High
+454-66-7440,22,Non-binary,4,58,0,9,6,Low,Very high,Low,Very high,9,Yes,Low quality,Exercise,Very low,Yes,Yes,Very low
+753-28-7167,27,Male,0,18,1,7,5,Very high,Very low,Moderate,Low,3,Yes,Very low quality,Reading,High,Yes,No,Low
+203-49-0874,22,Female,0,44,1,7,0,Low,Very high,High,Very high,4,No,High quality,Reading,Very high,No,Yes,Low
+415-41-7143,26,Male,3,4,4,4,1,Moderate,Moderate,Moderate,Very low,4,No,High quality,Exercise,Moderate,No,Yes,Very low
+352-71-4280,19,Male,1,56,8,10,0,Low,High,Very low,High,4,No,Moderate quality,Reading,Very high,No,Yes,Very low
+237-08-5949,18,Female,1,29,8,11,6,High,Very high,Moderate,Low,8,No,Low quality,Reading,Low,Yes,Yes,Very low
+134-38-2267,24,Female,3,4,8,8,1,Very low,Moderate,Very high,Low,9,No,Moderate quality,Spending Time Alone,Low,Yes,No,Low
+547-88-1614,29,Other,4,23,3,6,6,Low,Very high,Moderate,Moderate,2,Yes,Very high,Walking or Nature Walks,Low,Yes,No,Very low
+804-74-5321,28,Male,2,29,1,8,0,High,Moderate,Very high,Very high,2,Yes,Moderate quality,Exercise,Moderate,Yes,Yes,Very high
+313-73-8228,22,Female,2,49,2,5,1,Low,Very low,Moderate,Very high,3,No,Moderate quality,Travelling,High,No,Yes,High
+808-63-1924,29,Male,2,44,4,6,4,Low,Low,Moderate,Very high,3,Yes,Very low quality,Reading,Low,No,No,High
+642-70-1410,23,Female,0,47,6,8,9,Very high,Low,Very low,High,6,Yes,Very high,Meditation,Very high,No,Yes,Low
+556-62-7808,28,Male,3,24,5,10,10,Very high,Very high,Very low,High,9,No,Very high,Meditation,Very high,Yes,Yes,Very low
+800-14-7482,24,Female,1,11,8,5,10,Moderate,High,High,Very high,6,No,Very low quality,Walking or Nature Walks,Moderate,No,Yes,High
+662-06-0085,24,Male,2,21,8,5,0,High,High,Very high,Very low,8,No,High quality,Spending Time Alone,High,No,No,Very low
+299-74-7887,19,Female,4,47,7,11,10,Very high,Moderate,High,Moderate,5,No,Moderate quality,Social Media Engagement,Very low,No,Yes,Moderate
+145-29-0147,18,Male,1,14,5,8,3,High,Moderate,Very low,Low,8,No,Moderate quality,Spending Time Alone,Low,Yes,No,Very low
+815-87-5163,24,Male,2,7,7,10,3,Moderate,Low,Moderate,Low,5,No,Moderate quality,Social Media Engagement,Very high,Yes,Yes,Very high
+753-61-1198,27,Female,0,45,8,12,6,Very low,Very high,Moderate,Very low,9,No,Moderate quality,Yoga,High,Yes,No,Moderate
+461-28-4962,24,Male,1,4,7,5,1,Very low,Very low,High,Very low,7,Yes,High quality,Watching Sports,High,No,No,Very high
+413-03-4492,25,Female,1,20,5,9,1,High,Very high,Very high,High,3,No,High quality,Yoga,Moderate,No,No,Low
+753-01-4944,21,Female,3,25,6,10,8,High,High,Very high,High,6,Yes,Very low quality,Reading,Low,Yes,Yes,Very low
+198-16-6530,21,Female,1,15,1,4,7,Low,Moderate,Low,Low,2,No,Very low quality,Meditation,Moderate,No,No,High
+602-70-7449,24,Male,4,44,4,12,4,Very high,High,Moderate,Very high,2,Yes,Low quality,Watching Sports,High,Yes,No,Moderate
+807-08-9130,30,Male,3,3,3,10,3,Very high,Very high,Moderate,Moderate,6,No,Low quality,Exercise,Very low,Yes,Yes,Moderate
+682-85-4744,30,Female,1,39,1,8,5,Moderate,Very high,Very low,High,10,No,High quality,Travelling,Low,Yes,No,Moderate
+477-39-7180,22,Female,2,28,0,7,6,Moderate,Very low,Very low,Very high,1,Yes,High quality,Reading,Moderate,No,Yes,High
+187-89-3320,25,Female,2,38,4,7,0,Very low,High,Low,High,2,Yes,High quality,Reading,High,No,No,High
+724-36-6125,27,Female,0,16,0,10,1,High,Very low,High,Very high,6,Yes,Low quality,Spending Time Alone,Very low,No,No,High
+857-86-6617,19,Female,3,56,8,10,9,Low,Very high,Low,Very low,5,No,Moderate quality,Walking or Nature Walks,Moderate,No,Yes,High
+561-26-2299,28,Female,4,29,8,5,3,Low,Low,Moderate,High,7,Yes,Moderate quality,Reading,Low,No,No,Very low
+311-80-2077,28,Female,4,0,3,8,8,Very low,Very high,Moderate,Low,3,No,High quality,Exercise,Very high,Yes,Yes,Very high
+444-95-5357,29,Female,2,18,2,12,8,High,Moderate,Moderate,Moderate,4,No,Very high,Walking or Nature Walks,Very high,Yes,Yes,Moderate
+745-17-9052,27,Male,4,16,4,12,1,Low,Very low,Low,Very low,8,Yes,Very low quality,Walking or Nature Walks,Very high,No,No,Low
+508-21-9829,30,Other,2,23,5,9,5,High,Moderate,High,High,8,No,Very high,Talking to Friends,Very low,No,No,Low
+851-45-3801,20,Male,3,20,8,6,5,Very low,Very low,Low,High,4,No,Very low quality,Walking or Nature Walks,High,Yes,No,Very low
+677-98-2595,26,Male,3,28,7,12,8,Very low,Very high,Very low,High,1,No,Moderate quality,Walking or Nature Walks,Low,No,No,Moderate
+200-05-4427,30,Male,1,34,3,8,6,High,Low,Very high,Low,4,Yes,High quality,Walking or Nature Walks,Low,Yes,Yes,Moderate
+606-27-0947,30,Male,3,50,7,6,0,Very high,Very high,High,Moderate,3,Yes,Very low quality,Meditation,Low,Yes,No,High
+780-34-7404,28,Male,4,47,2,5,8,Low,Moderate,High,High,4,No,Very low quality,Talking to Friends,High,No,No,High
+578-68-4662,25,Female,0,40,1,9,1,Very high,Moderate,Low,Low,5,No,Very high,Yoga,High,No,Yes,Moderate
+559-73-5257,18,Male,1,33,6,11,8,Moderate,High,High,Moderate,1,Yes,Low quality,Walking or Nature Walks,Low,No,No,Very low
+270-63-4953,29,Male,1,56,2,9,10,Very low,Low,Very low,High,10,No,Very low quality,Reading,Very low,Yes,No,Moderate
+351-32-7438,19,Male,3,56,5,5,3,Low,High,Low,High,1,Yes,High quality,Walking or Nature Walks,Low,Yes,Yes,High
+123-28-3736,27,Male,3,37,5,10,6,High,Moderate,High,Very low,5,Yes,Very high,Meditation,Low,No,Yes,Very low
+551-07-0629,19,Female,4,1,4,11,8,Low,Moderate,Moderate,High,7,No,Low quality,Walking or Nature Walks,Very high,Yes,No,Very high
+426-06-7163,30,Male,3,59,1,8,4,Low,High,High,Low,8,No,Very high,Yoga,Moderate,Yes,Yes,Very low
+710-66-1494,24,Female,2,30,7,10,6,Very high,High,Very low,Low,6,No,Very low quality,Spending Time Alone,Very low,No,Yes,Moderate
+426-11-4313,18,Male,3,53,6,7,8,Very high,Very low,Very low,Low,1,Yes,High quality,Meditation,Moderate,No,Yes,Very high
+540-91-7162,28,Male,4,9,3,11,1,Moderate,Low,Very low,High,7,Yes,Very low quality,Talking to Friends,High,No,No,Very low
+311-67-1045,25,Female,4,41,7,9,3,Very low,High,High,Very low,2,Yes,Very high,Spending Time Alone,High,No,Yes,Very low
+617-48-8523,27,Male,1,27,1,12,1,Moderate,High,High,Moderate,1,Yes,High quality,Exercise,Low,Yes,Yes,High
+400-92-3567,18,Female,1,0,3,11,7,Very high,Very high,Low,Low,5,No,Low quality,Watching Sports,Moderate,No,No,Moderate
+659-59-5137,27,Male,3,40,4,7,7,Moderate,Very high,High,Low,3,No,Low quality,Social Media Engagement,Moderate,Yes,Yes,Moderate
+330-13-8536,30,Male,4,44,5,6,8,Very high,High,High,Low,3,Yes,Moderate quality,Reading,Very high,No,No,Low
+654-71-3880,25,Male,2,46,2,5,1,Very low,Very high,Moderate,Very low,8,Yes,Moderate quality,Watching Sports,High,No,No,Low
+379-34-7617,21,Female,0,47,6,9,7,Low,Low,Low,Moderate,3,Yes,Very low quality,Exercise,Moderate,No,No,Very low
+650-55-0326,29,Female,4,38,7,9,10,Very low,Very low,Very low,Moderate,1,Yes,Very high,Travelling,Very high,Yes,No,High
+626-99-1919,21,Male,1,44,3,9,4,Low,Very low,Moderate,Low,4,No,Very high,Watching Sports,Very high,No,Yes,Very high
+746-48-8600,26,Female,3,53,1,8,7,High,Very low,Very low,Very high,3,Yes,Very low quality,Social Media Engagement,Very low,Yes,No,Low
+336-64-6627,23,Male,0,60,7,11,0,Very high,Low,High,Very low,5,No,Very low quality,Walking or Nature Walks,Very low,No,Yes,Low
+454-52-5179,20,Male,1,21,1,8,8,Very low,Very high,Very high,Low,2,No,Low quality,Reading,Low,Yes,Yes,High
+241-31-8936,20,Female,0,47,6,10,8,Very low,High,Low,Very low,7,Yes,High quality,Talking to Friends,High,No,Yes,Low
+683-71-7475,30,Male,2,10,1,9,1,High,Very high,Moderate,Very low,10,Yes,Very low quality,Talking to Friends,Low,Yes,No,Very high
+569-85-6676,24,Female,1,48,6,11,4,Very high,Low,Moderate,Low,10,No,Very high,Walking or Nature Walks,Very high,Yes,No,Moderate
+593-17-5747,29,Male,1,45,0,12,6,Very high,Very low,Low,Very high,3,No,Low quality,Social Media Engagement,High,No,No,High
+510-80-3056,25,Male,2,13,1,8,9,High,Very high,Low,High,5,No,High quality,Yoga,Low,No,Yes,Moderate
+880-57-0413,29,Male,3,43,2,10,0,High,Very low,Low,High,10,No,Low quality,Walking or Nature Walks,Low,No,No,Low
+779-50-6123,22,Female,3,3,0,8,5,Very high,Moderate,Very low,Very high,9,No,Moderate quality,Reading,Low,No,Yes,Low
+223-73-6426,18,Female,2,28,5,7,3,Very high,Moderate,Very low,Moderate,4,No,Very high,Walking or Nature Walks,Very high,Yes,No,Low
+677-75-1654,24,Male,4,3,4,8,7,Very low,Very low,Low,Moderate,9,No,Low quality,Exercise,Low,No,Yes,Low
+846-50-6000,23,Male,0,2,5,7,4,High,Low,Very high,Very low,8,No,Very low quality,Exercise,Very high,Yes,No,Very high
+465-30-9041,19,Female,3,27,6,10,6,Very high,Moderate,High,High,4,Yes,High quality,Walking or Nature Walks,Very high,No,No,Very low
+199-36-3330,18,Female,4,13,5,11,7,Moderate,High,Very low,High,2,No,High quality,Walking or Nature Walks,Very high,Yes,Yes,Very high
+741-94-3934,29,Male,3,24,8,4,5,Moderate,Moderate,Very high,Very high,1,No,Very low quality,Exercise,Very high,Yes,No,Very low
+620-59-7310,25,Female,3,50,8,10,8,High,High,Very high,Moderate,1,Yes,Low quality,Walking or Nature Walks,Moderate,No,Yes,Moderate
+318-20-1854,29,Male,2,39,4,5,1,Very high,Very low,Moderate,Low,4,Yes,High quality,Meditation,High,Yes,No,Moderate
+361-13-4964,18,Male,0,27,0,6,9,Low,High,High,Very high,9,No,Very high,Meditation,Moderate,No,No,Low
+558-06-2488,18,Male,0,10,0,12,9,Low,Low,Low,High,9,No,Very high,Social Media Engagement,Low,Yes,Yes,Very high
+647-49-6549,19,Male,4,60,5,9,9,Very high,Very high,Low,High,10,Yes,Very high,Social Media Engagement,Low,No,Yes,High
+396-10-9556,22,Male,2,36,4,9,8,Very high,Very low,High,Moderate,4,Yes,Low quality,Social Media Engagement,High,No,No,High
+163-45-2420,30,Male,0,6,2,7,3,Moderate,Low,Low,Very high,5,No,High quality,Walking or Nature Walks,Very high,Yes,No,Very low
+263-28-9222,30,Female,2,21,8,11,4,Moderate,Moderate,Moderate,Low,8,No,Very high,Talking to Friends,Very high,No,Yes,Moderate
+863-56-3929,21,Female,1,9,8,6,5,Moderate,Low,High,Low,4,No,High quality,Walking or Nature Walks,Very high,Yes,No,Moderate
+823-55-1413,30,Female,2,54,2,9,3,Moderate,High,Very high,High,5,No,Very low quality,Walking or Nature Walks,High,Yes,No,Moderate
+393-36-0386,24,Male,4,15,5,4,7,High,Moderate,Moderate,Moderate,1,Yes,Low quality,Reading,Moderate,No,No,High
+483-79-6469,29,Male,2,1,7,12,4,Very low,High,Very low,Very high,7,Yes,Moderate quality,Meditation,Low,No,No,Moderate
+886-41-9710,21,Male,4,52,4,12,0,Very high,Very high,High,Very low,8,Yes,Moderate quality,Yoga,Very low,No,No,Very low
+123-52-5485,19,Male,4,0,3,5,10,Very low,Moderate,High,Low,1,Yes,Moderate quality,Reading,Very low,No,No,Moderate
+584-25-5327,28,Female,1,43,5,7,7,High,High,Very low,Very low,2,Yes,High quality,Talking to Friends,Low,Yes,No,Low
+282-64-9511,26,Female,2,42,5,4,6,Very high,Moderate,High,Very low,2,Yes,Very high,Reading,Moderate,No,Yes,Very low
+839-90-7246,24,Male,0,21,4,12,6,Very low,Very low,Moderate,Low,2,Yes,Low quality,Reading,Low,No,No,Very high
+197-16-6156,28,Male,3,44,8,7,2,Very high,Very high,Very low,Moderate,9,Yes,Very low quality,Walking or Nature Walks,Moderate,No,No,Very high
+453-60-8989,22,Female,0,36,8,8,10,Low,Low,High,Moderate,2,No,Very low quality,Spending Time Alone,High,No,Yes,Very high
+219-08-7978,27,Female,0,59,6,8,9,Very low,High,Very low,Very low,10,Yes,Very low quality,Yoga,High,Yes,Yes,High
+817-75-9957,23,Female,1,12,0,9,10,Low,Very low,Very low,Moderate,7,Yes,High quality,Talking to Friends,Moderate,Yes,No,Very high
+257-59-3889,27,Other,3,39,7,7,4,Low,Moderate,Low,Low,9,Yes,High quality,Exercise,Moderate,No,No,Very low
+648-04-5327,19,Male,1,40,0,7,9,Very low,Very low,Low,High,4,Yes,Moderate quality,Travelling,Moderate,Yes,No,Very low
+259-06-7837,21,Male,2,15,7,5,6,High,Very high,Low,Very low,10,No,Very low quality,Talking to Friends,Very high,Yes,Yes,Very high
+174-42-7135,21,Male,2,11,5,9,10,Very low,Moderate,Very low,Moderate,7,No,Very high,Travelling,Moderate,No,No,High
+478-23-0281,21,Male,0,51,6,10,0,Moderate,Low,Very high,High,5,No,Very high,Yoga,Very low,Yes,No,High
+224-73-0992,20,Female,0,29,8,7,8,High,High,Very high,Very low,6,No,High quality,Meditation,Moderate,No,Yes,Very low
+636-25-9534,29,Female,2,53,3,11,0,Moderate,High,Low,Very high,7,No,Very low quality,Meditation,Very low,Yes,Yes,High
+393-27-9582,19,Female,1,53,7,8,1,Moderate,High,Low,Moderate,2,Yes,Moderate quality,Spending Time Alone,Very high,Yes,Yes,Very low
+318-38-9465,27,Male,1,3,3,6,4,Moderate,Low,High,High,3,Yes,Moderate quality,Walking or Nature Walks,Low,Yes,No,Very high
+103-34-9967,26,Male,3,29,8,11,5,Very high,High,Moderate,Low,2,Yes,Low quality,Reading,Low,No,Yes,Very high
+327-70-4852,28,Female,4,7,1,11,4,Low,Very low,Moderate,Moderate,2,No,Very high,Reading,High,Yes,No,Low
+503-21-1367,18,Male,2,3,4,9,4,Low,Very high,Very high,Very low,5,No,Very high,Walking or Nature Walks,Very high,Yes,No,High
+699-55-4412,30,Male,3,1,6,10,8,Low,Very low,High,Moderate,7,Yes,Very low quality,Yoga,Low,No,Yes,High
+268-54-3043,30,Female,0,48,4,11,4,High,Very low,Low,High,10,No,Low quality,Talking to Friends,Low,No,Yes,Moderate
+745-80-5323,30,Other,0,15,4,5,6,Low,Moderate,Very low,Moderate,6,No,Moderate quality,Yoga,Moderate,Yes,No,Moderate
+724-01-5785,25,Female,3,44,6,5,5,High,Low,High,Moderate,1,No,High quality,Meditation,High,Yes,Yes,Low
+326-09-7471,20,Male,1,11,5,6,0,Very low,Moderate,Very high,Very high,5,Yes,Low quality,Spending Time Alone,Very low,Yes,Yes,Moderate
+670-07-5476,30,Male,4,43,4,7,0,Very low,Moderate,High,Low,5,Yes,Low quality,Travelling,Moderate,Yes,Yes,Low
+455-15-0002,18,Male,1,27,3,7,0,Very high,Low,Very high,High,6,No,Very high,Spending Time Alone,Very low,No,Yes,Very high
+661-89-6367,22,Male,0,17,0,7,3,Very high,Very high,Low,High,6,No,High quality,Travelling,High,No,Yes,Very high
+881-92-9952,27,Male,4,5,6,9,2,Very low,Low,Low,High,4,No,Very high,Walking or Nature Walks,Very high,No,No,Low
+112-30-3427,28,Male,4,33,0,11,10,Low,Low,Moderate,Moderate,9,No,Moderate quality,Meditation,Very low,Yes,No,High
+782-86-8699,25,Male,2,51,0,12,6,High,High,Very high,High,2,No,Very low quality,Talking to Friends,Low,Yes,No,Low
+790-70-7894,20,Female,0,10,1,10,9,Moderate,High,High,Moderate,3,Yes,Moderate quality,Travelling,Very low,Yes,Yes,High
+630-52-4757,25,Female,4,54,6,5,5,High,Very low,High,Low,4,Yes,Low quality,Yoga,Moderate,No,No,Very high
+366-66-5774,18,Male,4,55,7,4,9,Low,Low,Moderate,High,9,No,Very low quality,Yoga,Low,Yes,No,Very low
+831-13-0504,29,Male,2,57,8,9,6,Very low,High,High,Low,5,No,Moderate quality,Exercise,Moderate,No,No,Low
+464-13-1109,23,Male,0,56,6,6,7,High,High,High,High,2,Yes,Very low quality,Walking or Nature Walks,Very low,Yes,Yes,High
+792-49-4755,21,Male,3,1,8,8,5,Very high,Very low,High,Low,3,Yes,Low quality,Watching Sports,Moderate,No,No,Very high
+581-76-0875,25,Male,2,41,8,7,10,Very low,Low,Low,Very low,7,No,Low quality,Talking to Friends,High,No,Yes,Very high
+598-52-9686,28,Male,4,54,8,5,4,Moderate,Very low,Very high,Very low,6,Yes,Moderate quality,Travelling,Low,Yes,No,Low
+874-47-7830,20,Male,0,36,0,6,9,Moderate,Very high,Very high,Low,10,No,High quality,Reading,Low,No,Yes,High
+521-64-9078,19,Male,0,38,7,12,5,High,Very low,Very high,Very low,5,Yes,Very low quality,Yoga,Very high,Yes,Yes,Very low
+505-09-0766,18,Male,1,29,8,5,0,Moderate,Very low,Low,Very high,7,Yes,Low quality,Travelling,Low,Yes,Yes,Moderate
+891-03-5267,29,Male,3,11,5,10,4,Very high,Low,Very high,Very low,8,No,Moderate quality,Walking or Nature Walks,High,Yes,No,Very low
+536-05-0705,22,Female,1,1,5,11,5,High,Moderate,High,Very high,9,No,Low quality,Meditation,High,Yes,No,High
+146-27-2280,24,Female,0,59,8,5,8,Moderate,Moderate,Very low,Moderate,3,Yes,Very low quality,Social Media Engagement,Very low,Yes,No,Moderate
+339-64-6463,25,Other,4,48,5,4,6,Very low,Very high,Low,Moderate,10,Yes,Very low quality,Yoga,Moderate,Yes,No,Very high
+295-68-1492,20,Other,2,17,7,6,6,Very high,Very high,High,Very low,7,Yes,Low quality,Meditation,Very low,No,Yes,Moderate
+252-34-4732,20,Female,1,26,2,4,6,Very high,Low,Very high,Low,7,No,Low quality,Spending Time Alone,Low,No,No,Very high
+578-73-5589,26,Male,1,39,5,5,7,Very high,High,High,Very low,8,Yes,Very low quality,Meditation,Very high,Yes,No,Very high
+376-97-9137,20,Male,3,45,7,4,1,Low,Very high,High,Very high,6,Yes,Moderate quality,Yoga,High,Yes,Yes,Low
+121-67-9770,29,Female,0,7,5,7,3,Very high,Very low,Very high,Very high,2,Yes,Low quality,Travelling,Very high,Yes,Yes,Very high
+537-13-6762,26,Male,0,1,0,8,3,Very low,Very low,Low,Very high,10,No,Very low quality,Reading,Very high,No,No,Very low
+173-70-3512,18,Other,3,41,4,9,0,Very high,Moderate,High,Moderate,1,No,Moderate quality,Travelling,Very high,Yes,No,Very low
+221-66-5389,29,Female,2,42,5,9,7,Very low,Low,Very low,High,2,No,Very low quality,Yoga,Low,No,No,Moderate
+651-85-2824,25,Female,0,26,0,9,4,High,Very low,Very low,High,6,Yes,Low quality,Watching Sports,High,No,Yes,High
+724-61-2623,21,Female,4,6,1,8,2,Low,High,Low,Moderate,8,Yes,Moderate quality,Talking to Friends,Moderate,No,Yes,Moderate
+347-25-4208,23,Male,3,51,6,11,4,High,Very low,High,Moderate,3,No,Very high,Walking or Nature Walks,High,No,No,Low
+716-33-7124,22,Male,2,16,3,8,6,Moderate,Low,Very high,Very low,3,No,Low quality,Spending Time Alone,High,Yes,Yes,Very low
+337-94-9361,29,Male,2,28,4,7,5,Very low,Very low,High,Low,2,Yes,Very high,Yoga,Moderate,No,Yes,Very low
+897-98-3172,19,Male,3,47,3,11,6,Moderate,Low,High,Low,5,Yes,Very high,Social Media Engagement,Low,Yes,No,High
+386-99-3916,24,Female,1,20,3,12,3,Low,Very high,Moderate,Very high,4,No,High quality,Travelling,Very low,Yes,No,Very low
+526-47-2573,19,Male,0,13,0,6,2,High,Very low,Very high,Moderate,3,No,Very high,Walking or Nature Walks,Moderate,Yes,Yes,Very high
+811-33-4461,27,Male,0,25,7,11,7,High,Low,Moderate,High,4,Yes,Very high,Watching Sports,Low,No,No,Very high
+577-02-7831,23,Male,3,3,5,9,10,High,Moderate,Very high,Very high,2,Yes,Moderate quality,Watching Sports,Moderate,Yes,No,Low
+599-97-8174,30,Male,0,32,6,10,5,Very low,High,High,Very low,8,No,Moderate quality,Meditation,High,Yes,Yes,Low
+502-94-8037,25,Male,1,22,7,8,6,Very high,High,Moderate,Very low,7,No,High quality,Social Media Engagement,High,No,No,Low
+107-84-6181,25,Male,4,7,7,11,0,Very high,Very high,Moderate,Moderate,8,Yes,Very low quality,Talking to Friends,High,No,Yes,Moderate
+366-61-1857,25,Other,0,40,8,4,3,Low,Moderate,Very low,Low,5,No,High quality,Yoga,Very low,Yes,No,Moderate
+372-72-2322,30,Female,0,19,5,9,4,Low,Low,Low,Very high,3,Yes,Moderate quality,Social Media Engagement,Very high,No,Yes,High
+671-32-7672,21,Female,2,13,1,5,5,Low,Very low,Moderate,Low,6,Yes,Low quality,Social Media Engagement,Moderate,No,No,Moderate
+875-11-7909,27,Female,3,31,5,6,3,High,Very low,Moderate,Moderate,10,Yes,Moderate quality,Exercise,Very high,Yes,Yes,High
+744-28-9884,25,Other,1,2,3,12,2,Very low,Very high,Very high,Very low,5,No,Very high,Talking to Friends,Very low,No,No,Moderate
+846-80-2635,30,Female,4,34,7,6,3,Low,Moderate,Very low,Moderate,10,Yes,Low quality,Watching Sports,Very low,No,Yes,Very high
+231-60-6613,23,Female,3,27,5,5,9,Moderate,High,Very high,Very high,4,Yes,Very high,Walking or Nature Walks,Moderate,Yes,Yes,High
+499-56-4811,30,Male,2,35,3,9,4,High,High,Low,Very high,3,No,Very high,Watching Sports,High,Yes,Yes,High
+218-29-6698,21,Male,2,11,8,7,3,Very high,High,High,Very low,1,Yes,Very high,Spending Time Alone,Moderate,Yes,No,Very low
+789-11-8047,29,Female,1,47,3,12,1,Low,Low,High,Moderate,3,No,Very low quality,Travelling,Very high,No,No,Moderate
+600-81-2221,30,Female,4,12,5,4,8,Very low,Very low,Low,Very high,1,No,Low quality,Social Media Engagement,Very high,Yes,No,Very high
+290-98-7153,22,Female,0,4,5,12,0,Low,Very low,Low,High,2,No,Moderate quality,Exercise,High,No,No,High
+324-29-3731,21,Female,3,54,6,12,4,Moderate,High,Very high,Very low,1,No,High quality,Talking to Friends,Moderate,No,No,Very low
+655-26-0644,27,Male,1,38,0,9,6,Low,Low,High,Very low,9,No,Very low quality,Watching Sports,High,No,No,High
+391-30-9845,28,Female,0,15,7,12,3,High,Low,High,Moderate,2,No,High quality,Watching Sports,Very low,No,Yes,Very low
+652-68-2428,28,Female,1,3,8,12,8,Very high,Low,Very high,High,1,Yes,Low quality,Exercise,Low,Yes,No,Very high
+556-49-2808,22,Female,0,37,2,11,2,Low,High,Moderate,Moderate,1,No,High quality,Exercise,Low,No,Yes,Low
+136-61-4195,26,Female,3,43,7,5,10,Low,Low,Low,Very low,5,No,High quality,Yoga,Very low,No,Yes,High
+348-08-4496,25,Male,1,49,4,8,7,Very high,Moderate,Low,Low,1,No,Very high,Watching Sports,Very high,No,Yes,Low
+876-38-2404,22,Male,4,56,0,8,5,Very low,Very low,Moderate,Very high,10,No,Very low quality,Talking to Friends,Very low,No,Yes,Very high
+591-08-8279,21,Male,0,0,3,7,8,Very high,Very low,Very low,Very low,9,No,Very low quality,Meditation,Very high,No,No,Very high
+421-78-2279,18,Male,3,5,3,11,5,High,Moderate,Low,Very low,5,No,Very low quality,Talking to Friends,Very high,No,Yes,Very high
+149-42-2247,25,Female,3,30,7,7,8,Low,Very low,High,Low,4,No,Very high,Meditation,Very high,No,Yes,Very low
+183-07-7377,18,Female,4,42,0,10,0,Very low,Very low,High,Very low,8,Yes,Very high,Travelling,Very low,Yes,Yes,High
+835-54-9143,30,Female,1,48,4,6,2,Moderate,Moderate,Moderate,High,7,No,Moderate quality,Travelling,Low,Yes,No,Low
+451-63-4332,27,Female,1,20,5,7,10,Very high,Very high,Moderate,Very low,7,No,High quality,Spending Time Alone,Moderate,Yes,Yes,Very low
+273-09-0415,28,Female,3,4,5,4,3,Low,Moderate,Very low,Low,6,Yes,High quality,Social Media Engagement,Moderate,Yes,Yes,Very low
+233-20-3736,19,Female,0,41,8,4,8,Low,Moderate,High,Moderate,6,Yes,High quality,Yoga,Very high,No,No,High
+516-25-2354,22,Other,0,32,7,12,8,Very high,Very low,Moderate,Very high,3,No,Very low quality,Spending Time Alone,High,No,No,Moderate
+313-21-0463,19,Male,2,28,7,4,9,Very low,Very low,Moderate,Very low,9,Yes,Moderate quality,Walking or Nature Walks,Moderate,Yes,No,Low
+821-11-9235,21,Other,2,9,2,5,7,Very low,Very low,Very high,Moderate,3,No,Very low quality,Watching Sports,Very high,Yes,Yes,Very high
+331-90-0090,26,Male,0,24,7,7,7,Low,Very low,Moderate,Moderate,4,Yes,Moderate quality,Spending Time Alone,Moderate,Yes,Yes,High
+220-11-3284,23,Female,4,53,4,6,3,High,Low,Moderate,High,2,No,Very high,Travelling,High,Yes,Yes,Very high
+679-31-5831,23,Female,2,15,6,12,5,Low,Very low,Very high,Very high,5,Yes,Low quality,Watching Sports,High,Yes,Yes,Low
+748-61-0034,21,Male,0,56,0,10,10,Very high,Very high,Very low,High,5,Yes,Very high,Meditation,High,Yes,No,Very high
+469-77-4569,28,Female,2,32,3,4,1,Moderate,Very high,Moderate,Very low,7,Yes,High quality,Travelling,Very high,No,No,Very low
+544-61-7082,18,Female,2,52,1,5,5,Very high,Low,Very low,Moderate,10,No,Very high,Walking or Nature Walks,High,Yes,No,Low
+852-55-4127,22,Female,2,0,0,7,7,Very high,Moderate,Very high,Moderate,8,Yes,Low quality,Spending Time Alone,Very low,No,No,High
+692-18-6999,30,Male,0,1,6,9,9,High,High,High,High,4,Yes,Very high,Meditation,High,No,Yes,Very high
+169-44-3996,20,Female,0,59,4,8,6,High,Low,Low,Low,7,Yes,Very high,Watching Sports,High,Yes,No,Very high
+255-13-7524,26,Male,2,47,1,5,8,Low,Moderate,Low,High,10,Yes,Very low quality,Walking or Nature Walks,Very high,Yes,No,Very low
+459-73-3957,20,Male,2,15,2,12,0,Very low,Low,Very high,Low,10,No,Moderate quality,Watching Sports,High,No,Yes,Moderate
+344-44-2876,26,Male,3,54,5,11,7,Very high,Moderate,Low,Moderate,9,No,High quality,Walking or Nature Walks,Very low,No,No,Low
+809-78-0926,25,Other,2,45,6,7,1,Very low,Moderate,High,Very low,8,No,Very low quality,Watching Sports,Very high,Yes,No,Low
+473-59-3766,22,Male,3,4,7,6,4,Very low,Moderate,High,Very low,3,No,Very low quality,Social Media Engagement,Low,No,No,Low
+306-40-3812,22,Non-binary,2,42,4,4,2,Very low,Very low,High,Very high,1,Yes,Very high,Exercise,Very low,Yes,No,High
+196-34-9654,29,Male,4,31,3,9,0,Very high,Moderate,Low,Very high,6,No,High quality,Yoga,Very low,No,No,Moderate
+326-62-8795,27,Female,2,39,0,11,2,Low,Moderate,Very low,Moderate,3,Yes,Low quality,Watching Sports,High,Yes,Yes,Low
+368-30-8591,30,Female,4,57,4,9,8,Very low,Low,Very low,High,5,Yes,Low quality,Walking or Nature Walks,Very high,No,Yes,Moderate
+259-58-1974,21,Female,0,34,0,5,6,High,High,Low,Moderate,2,No,Low quality,Watching Sports,Very low,No,No,Moderate
+694-99-6317,25,Male,3,56,2,7,0,Very low,Very high,Low,Moderate,1,No,Moderate quality,Walking or Nature Walks,Very low,Yes,Yes,Very high
+735-88-1756,28,Male,4,12,6,9,6,Moderate,High,Very low,Very high,1,No,Moderate quality,Yoga,High,Yes,No,Moderate
+577-96-2463,19,Male,0,18,4,8,2,Low,High,Moderate,Moderate,1,Yes,High quality,Social Media Engagement,Moderate,Yes,No,High
+808-66-1685,18,Female,4,17,0,11,4,Very low,Low,Very low,High,5,Yes,Very high,Spending Time Alone,Very high,Yes,Yes,Very high
+336-14-7577,18,Male,2,9,6,10,6,Moderate,High,High,High,5,No,Very low quality,Reading,Very high,No,Yes,Low
+389-61-8098,22,Male,2,29,5,4,6,Low,Very high,Moderate,Very high,5,No,High quality,Watching Sports,Moderate,Yes,Yes,High
+883-97-5612,18,Female,2,39,2,5,3,Low,Very low,High,Very low,2,No,High quality,Travelling,Very high,No,Yes,Very high
+241-88-9615,18,Male,0,60,6,6,2,Moderate,Very high,Low,Moderate,7,Yes,Very low quality,Reading,Moderate,Yes,No,Moderate
+702-91-2228,20,Female,4,2,5,9,7,High,Very high,Moderate,Moderate,1,Yes,Moderate quality,Spending Time Alone,High,Yes,Yes,Very low
+754-66-4385,24,Male,1,49,7,4,5,Low,High,Moderate,Very low,6,Yes,Very high,Reading,Moderate,No,Yes,High
+529-73-2230,28,Male,0,3,3,7,8,Moderate,Very low,Very high,Very low,3,No,Very high,Meditation,Very low,Yes,Yes,Moderate
+552-17-5578,29,Other,4,52,0,11,7,Very high,Low,High,Low,6,Yes,High quality,Spending Time Alone,High,Yes,No,Very high
+615-46-9937,19,Male,4,46,2,4,8,Very low,Very low,Low,Very low,4,No,Very low quality,Social Media Engagement,Very low,Yes,No,Very high
+627-88-9175,19,Male,4,26,5,9,1,Moderate,High,Low,Low,7,No,Moderate quality,Meditation,Low,Yes,Yes,Low
+384-45-8190,27,Female,1,55,1,8,2,Very low,High,Low,High,2,No,Moderate quality,Walking or Nature Walks,Very high,Yes,No,Moderate
+830-78-6799,19,Male,0,1,8,9,10,Very high,Low,Very high,Low,3,Yes,Low quality,Travelling,Very high,Yes,Yes,Very high
+442-22-8487,26,Male,2,13,6,7,9,High,Low,Very low,Moderate,9,Yes,High quality,Meditation,High,Yes,Yes,Very low
+139-21-3471,23,Male,3,59,6,8,9,Very high,High,Low,Moderate,5,Yes,Very low quality,Yoga,Moderate,Yes,Yes,Very low
+822-59-2803,26,Other,2,1,7,6,9,Very high,Low,Low,Very low,8,Yes,High quality,Reading,Very high,No,Yes,High
+795-24-8301,24,Male,1,1,2,9,7,Low,Moderate,Very high,Very low,1,Yes,High quality,Travelling,Very high,No,No,Moderate
+889-99-6609,18,Male,2,26,7,8,9,Low,High,Low,Very high,1,No,Very low quality,Watching Sports,High,Yes,Yes,Very low
+174-93-0351,22,Male,2,33,7,12,7,High,Very high,Moderate,High,9,No,Very high,Spending Time Alone,High,No,Yes,Very low
+123-20-9401,19,Male,1,42,3,7,4,Very high,Very low,Moderate,Moderate,6,No,Very low quality,Exercise,High,Yes,Yes,Very high
+792-95-3865,30,Female,3,47,0,7,10,Low,Very high,Very high,Moderate,4,Yes,High quality,Reading,Moderate,No,No,Moderate
+893-18-6851,22,Male,1,36,4,6,5,Very low,Very low,Very low,High,2,No,Low quality,Spending Time Alone,Low,No,Yes,Low
+344-90-2479,30,Female,2,58,8,11,3,Low,Low,Moderate,Very low,5,No,High quality,Yoga,Very high,No,No,High
+697-82-5034,23,Male,1,59,2,9,8,Very high,Moderate,High,Moderate,3,Yes,Very high,Travelling,Very low,No,No,Very low
+573-17-2120,22,Female,1,42,2,5,4,High,Low,Low,High,8,Yes,High quality,Watching Sports,Moderate,No,Yes,Very high
+659-78-0605,25,Male,2,40,6,11,9,Low,Very high,Moderate,Moderate,1,Yes,High quality,Travelling,Very low,No,No,Low
+593-08-9597,21,Other,0,0,8,4,10,Moderate,Very low,Moderate,Moderate,10,Yes,Low quality,Watching Sports,Low,Yes,No,Moderate
+549-47-0917,22,Female,1,40,3,8,1,High,Very low,Very low,Low,10,Yes,High quality,Yoga,Low,No,No,Low
+489-81-9800,21,Female,1,40,5,11,1,Moderate,Very low,High,High,5,No,Low quality,Walking or Nature Walks,Very low,Yes,No,Very high
+541-90-1529,20,Other,0,30,6,11,3,Low,Very high,Very low,Moderate,9,No,Very low quality,Exercise,Low,No,Yes,High
+629-88-8786,24,Female,1,22,4,11,6,High,Very high,High,Very low,9,Yes,Moderate quality,Walking or Nature Walks,High,Yes,No,Very high
+447-25-1797,26,Male,0,30,1,10,4,Low,Very high,Very low,Moderate,8,No,Very high,Meditation,Very low,Yes,Yes,High
+813-56-9068,24,Male,4,5,5,4,9,Moderate,High,Moderate,Moderate,6,Yes,Low quality,Spending Time Alone,Low,Yes,No,Very low
+730-09-1563,18,Male,4,11,2,4,2,Low,High,Very low,Low,9,No,High quality,Meditation,Moderate,No,No,Very high
+266-11-0157,22,Male,3,54,2,10,6,High,Very high,Very high,Moderate,1,No,Low quality,Talking to Friends,Low,Yes,Yes,Very low
+192-96-8313,26,Female,1,1,8,6,4,Moderate,Moderate,Very high,Moderate,10,Yes,Very high,Talking to Friends,High,Yes,No,Moderate
+897-18-9984,20,Female,3,25,5,11,9,Very low,High,Low,Very high,3,No,Low quality,Spending Time Alone,Very low,No,Yes,Low
+639-08-6045,26,Female,0,16,5,12,6,Low,High,Very low,Low,7,No,Moderate quality,Yoga,Low,Yes,Yes,High
+608-31-7226,19,Female,2,28,1,12,4,Moderate,Very low,High,High,4,Yes,Moderate quality,Travelling,High,No,Yes,Moderate
+345-50-9214,30,Male,3,2,2,7,6,Very high,Moderate,High,Very low,2,No,Very low quality,Watching Sports,High,No,Yes,Moderate
+556-41-4631,29,Female,0,26,7,6,0,Moderate,Low,Low,Moderate,10,Yes,High quality,Watching Sports,Moderate,No,Yes,Moderate
+709-69-0922,20,Male,3,52,7,7,1,Very high,Very low,Low,Moderate,6,No,Very high,Walking or Nature Walks,High,Yes,No,High
+745-98-9303,19,Male,3,1,0,11,10,High,High,Very low,Very high,7,Yes,Moderate quality,Reading,Moderate,Yes,Yes,Low
+181-96-3279,24,Male,4,24,7,10,0,Very low,Very low,Very low,Very low,10,No,High quality,Social Media Engagement,Very low,No,Yes,Low
+129-32-7813,24,Male,1,8,6,4,6,High,High,Very high,High,10,No,Low quality,Reading,High,Yes,No,Low
+521-41-0961,19,Male,4,34,8,11,10,Moderate,Moderate,Very low,Very low,7,Yes,Moderate quality,Reading,Very high,Yes,No,Low
+626-36-8884,30,Female,0,41,4,7,2,Moderate,Low,Low,Low,4,Yes,Very low quality,Walking or Nature Walks,Very high,No,Yes,Low
+600-89-4992,27,Female,3,9,0,8,9,Low,Low,Low,Very low,5,Yes,Very high,Watching Sports,Low,Yes,No,Moderate
+143-10-3794,30,Female,2,38,0,9,2,Low,Low,Very high,Very low,4,No,Low quality,Travelling,Very low,Yes,Yes,Moderate
+386-97-0412,30,Male,4,17,0,6,2,Very high,Low,Moderate,Moderate,4,Yes,Moderate quality,Exercise,Very low,Yes,Yes,High
+569-33-7852,27,Female,2,53,8,7,5,Low,Very low,High,Low,1,Yes,High quality,Walking or Nature Walks,Moderate,Yes,Yes,Very high
+593-06-7718,25,Male,0,15,5,4,3,Very low,Very high,Very low,Low,4,No,Very high,Walking or Nature Walks,Moderate,No,Yes,High
+663-15-0506,18,Male,3,41,2,4,1,Very high,Moderate,Moderate,Very low,1,Yes,Low quality,Travelling,Very high,No,Yes,High
+384-12-1816,25,Male,0,0,4,6,0,Low,Moderate,Very high,High,9,No,Low quality,Meditation,Very low,Yes,No,High
+527-24-3188,30,Male,1,36,0,10,10,Very high,High,Very high,Moderate,3,Yes,High quality,Yoga,Very low,No,No,Very low
+544-98-6919,25,Male,0,39,6,10,1,Low,Very low,Low,Moderate,8,No,High quality,Yoga,Very high,No,Yes,Very high
+836-77-4994,19,Male,4,7,6,7,8,Low,Very low,Very low,Moderate,5,Yes,Low quality,Travelling,Very low,No,No,High
+826-89-7993,24,Other,2,50,4,11,8,Very high,Low,High,Very high,2,Yes,Very low quality,Exercise,Moderate,Yes,No,Low
+681-15-6754,23,Female,3,5,6,12,7,Very low,High,Low,Very low,1,Yes,Low quality,Meditation,High,Yes,No,Very low
+714-33-5373,23,Male,1,17,3,11,5,Low,High,Moderate,Moderate,9,Yes,Very high,Social Media Engagement,High,Yes,No,Moderate
+849-54-1252,29,Female,1,15,8,10,4,Low,Very low,Low,Low,2,No,High quality,Meditation,High,No,Yes,Moderate
+862-68-5364,21,Female,3,2,3,5,9,Very high,Very low,High,High,4,Yes,Very high,Reading,Low,Yes,No,Very low
